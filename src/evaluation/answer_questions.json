@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "description": "Answer quality evaluation dataset for CloudOps Knowledge Navigator. Answerable questions are supported by the local knowledge base (output/chunks.jsonl). Two out-of-knowledge-base questions check that the assistant says when the knowledge base does not contain enough information.",
+  "language": "en",
+  "questions": [
+    {
+      "id": "A01",
+      "topic": "Docker",
+      "category": "devops",
+      "question": "Explain Docker images and containers. Include the relationship between an image, a Dockerfile and a container.",
+      "expect_insufficient": false,
+      "expected_key_terms": ["image", "container", "dockerfile", "volume"]
+    },
+    {
+      "id": "A02",
+      "topic": "AWS",
+      "category": "cloud",
+      "question": "What is Amazon EC2, and what are AMIs and security groups?",
+      "expect_insufficient": false,
+      "expected_key_terms": ["ec2", "ami", "security group", "instance"]
+    },
+    {
+      "id": "A03",
+      "topic": "Kubernetes",
+      "category": "devops",
+      "question": "Explain Kubernetes pods and Deployments.",
+      "expect_insufficient": false,
+      "expected_key_terms": ["pod", "deployment", "container"]
+    },
+    {
+      "id": "A04",
+      "topic": "CI/CD",
+      "category": "devops",
+      "question": "What are the stages of a typical CI/CD pipeline?",
+      "expect_insufficient": false,
+      "expected_key_terms": ["checkout", "install", "test", "build", "deploy", "rollback"]
+    },
+    {
+      "id": "A05",
+      "topic": "Terraform",
+      "category": "devops",
+      "question": "How do the Terraform workflow and Terraform state work?",
+      "expect_insufficient": false,
+      "expected_key_terms": ["init", "plan", "apply", "state"]
+    },
+    {
+      "id": "A06",
+      "topic": "Monitoring",
+      "category": "devops",
+      "question": "What are the golden signals in monitoring?",
+      "expect_insufficient": false,
+      "expected_key_terms": ["latency", "traffic", "errors", "saturation"]
+    },
+    {
+      "id": "A07",
+      "topic": "Linux",
+      "category": "devops",
+      "question": "Which Linux commands check disk space, memory and listening ports?",
+      "expect_insufficient": false,
+      "expected_key_terms": ["df", "free", "ss"]
+    },
+    {
+      "id": "A08",
+      "topic": "Security and DevSecOps",
+      "category": "devops",
+      "question": "What is DevSecOps least privilege?",
+      "expect_insufficient": false,
+      "expected_key_terms": ["least privilege", "permissions", "roles"]
+    },
+    {
+      "id": "A09",
+      "topic": "Cloud Computing",
+      "category": "cloud",
+      "question": "Explain the shared responsibility model in cloud computing.",
+      "expect_insufficient": false,
+      "expected_key_terms": ["provider", "customer", "security"]
+    },
+    {
+      "id": "A10",
+      "topic": "Networking",
+      "category": "devops",
+      "question": "How does DNS work and what are A, AAAA and CNAME records?",
+      "expect_insufficient": false,
+      "expected_key_terms": ["dns", "a record", "aaaa", "cname"]
+    },
+    {
+      "id": "A11",
+      "topic": "AWS",
+      "category": "cloud",
+      "question": "What is the current price of an AWS Lambda invocation in Indian rupees?",
+      "expect_insufficient": true,
+      "expected_key_terms": []
+    },
+    {
+      "id": "A12",
+      "topic": "Kubernetes",
+      "category": "devops",
+      "question": "How do I configure a Kafka cluster on OpenShift?",
+      "expect_insufficient": true,
+      "expected_key_terms": []
+    }
+  ]
+}

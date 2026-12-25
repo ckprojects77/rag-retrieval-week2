@@ -1,0 +1,2304 @@
+{
+  "mode": "offline: fake HashEmbeddings(dim=64) + FakeLLM fixed reply",
+  "note": "This matrix checks pipeline behaviour and contracts across every strategy and response profile. It is not Gemini answer-quality evidence. Metadata retrieval is filter-only, so it returns category matches even for an unrelated question. Fake hash embeddings can give a small positive similarity through bucket collisions, so embedding strategies may return one unrelated hit; BM25 has no false token matches.",
+  "strategies": [
+    "bm25",
+    "semantic",
+    "topk",
+    "metadata",
+    "mmr",
+    "hybrid"
+  ],
+  "response_profiles": [
+    "short",
+    "medium",
+    "detailed",
+    "deep_dive",
+    "custom"
+  ],
+  "questions": [
+    {
+      "id": "Docker",
+      "category": "devops",
+      "question": "Explain Docker containers and images",
+      "expect_insufficient": false
+    },
+    {
+      "id": "AWS",
+      "category": "cloud",
+      "question": "Explain Amazon AWS EC2 instances",
+      "expect_insufficient": false
+    },
+    {
+      "id": "Unrelated",
+      "category": "devops",
+      "question": "How do I bake sourdough bread at home?",
+      "expect_insufficient": true
+    }
+  ],
+  "total_runs": 90,
+  "failure_count": 0,
+  "failures": [],
+  "runs": [
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Docker",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "bm25",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "bm25",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "bm25",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "bm25",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "bm25",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "semantic",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "semantic",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "semantic",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "semantic",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "semantic",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "topk",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "topk",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "topk",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "topk",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "topk",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "metadata",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "metadata",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "metadata",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "metadata",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "metadata",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 1,
+      "hit_categories": [
+        "cloud"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "mmr",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "mmr",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "mmr",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "mmr",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "mmr",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "hybrid",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "hybrid",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "hybrid",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "AWS",
+      "domain": "cloud",
+      "strategy": "hybrid",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 0,
+      "hit_categories": [],
+      "context_segments": 0,
+      "insufficient": true,
+      "citations": 0,
+      "cited_numbers": [],
+      "answer_tokens_estimate": 15,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 0,
+      "learning_resources": 0,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 0,
+      "hit_categories": [],
+      "context_segments": 0,
+      "insufficient": true,
+      "citations": 0,
+      "cited_numbers": [],
+      "answer_tokens_estimate": 15,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 0,
+      "learning_resources": 0,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 0,
+      "hit_categories": [],
+      "context_segments": 0,
+      "insufficient": true,
+      "citations": 0,
+      "cited_numbers": [],
+      "answer_tokens_estimate": 15,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 0,
+      "learning_resources": 0,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 0,
+      "hit_categories": [],
+      "context_segments": 0,
+      "insufficient": true,
+      "citations": 0,
+      "cited_numbers": [],
+      "answer_tokens_estimate": 15,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 0,
+      "learning_resources": 0,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "bm25",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 0,
+      "hit_categories": [],
+      "context_segments": 0,
+      "insufficient": true,
+      "citations": 0,
+      "cited_numbers": [],
+      "answer_tokens_estimate": 15,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 0,
+      "learning_resources": 0,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "semantic",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 1,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 1,
+      "insufficient": false,
+      "citations": 1,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "topk",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "metadata",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "mmr",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "short",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 180,
+      "response_label": "Short",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 450,
+      "response_label": "Medium",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "detailed",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 900,
+      "response_label": "Detailed",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "deep_dive",
+      "custom_tokens": null,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 1500,
+      "response_label": "Deep Dive",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    },
+    {
+      "question_id": "Unrelated",
+      "domain": "devops",
+      "strategy": "hybrid",
+      "response_length": "custom",
+      "custom_tokens": 300,
+      "hits": 4,
+      "hit_categories": [
+        "cloud",
+        "devops"
+      ],
+      "context_segments": 4,
+      "insufficient": false,
+      "citations": 4,
+      "cited_numbers": [
+        1
+      ],
+      "answer_tokens_estimate": 48,
+      "max_answer_tokens": 300,
+      "response_label": "Custom",
+      "related_concepts": 8,
+      "learning_resources": 5,
+      "warnings": [],
+      "timings_ms_present": true,
+      "error": null
+    }
+  ]
+}

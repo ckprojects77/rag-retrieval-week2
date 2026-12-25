@@ -1,0 +1,440 @@
+{
+  "version": "1.0",
+  "description": "Labelled retrieval evaluation dataset for CloudOps Knowledge Navigator. Each expected chunk ID is an actual chunk in output/chunks.jsonl (95 chunks, 14 sources, recursive chunking). Relevant chunks contain direct answer evidence for the question. The corpus hash and chunk count are recorded in the metadata below.",
+  "language": "en",
+  "corpus": {
+    "chunks_file": "output/chunks.jsonl",
+    "chunk_count": 95,
+    "source_count": 14,
+    "chunks_sha256": "94304b91907df9be1b84d434cedd0080dd8f2228931ae770e219053f6aa92db2",
+    "index_collection": "cloud_devops",
+    "embedding_model": "models/gemini-embedding-001",
+    "embedding_dimension": 3072
+  },
+  "evaluation_settings": {
+    "top_k": 4,
+    "metadata_strategy_filter": "category from each question",
+    "rerank": false
+  },
+  "topics": [
+    "Cloud Computing",
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "Linux",
+    "Networking",
+    "Git and GitHub",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Jenkins",
+    "GitHub Actions",
+    "Terraform",
+    "Monitoring",
+    "Security and DevSecOps"
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "topic": "Cloud Computing",
+      "category": "cloud",
+      "question": "What is cloud computing and what are the IaaS, PaaS and SaaS service models?",
+      "expected_sources": ["cloud_basics.md"],
+      "expected_chunk_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ]
+    },
+    {
+      "id": "Q02",
+      "topic": "Cloud Computing",
+      "category": "cloud",
+      "question": "Explain the shared responsibility model in cloud computing.",
+      "expected_sources": ["cloud_basics.md"],
+      "expected_chunk_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ]
+    },
+    {
+      "id": "Q03",
+      "topic": "Cloud Computing",
+      "category": "cloud",
+      "question": "What are the main areas of a cloud bill?",
+      "expected_sources": ["cloud_basics.md"],
+      "expected_chunk_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ]
+    },
+    {
+      "id": "Q04",
+      "topic": "AWS",
+      "category": "cloud",
+      "question": "Explain Amazon EC2, AMIs, instance types and security groups.",
+      "expected_sources": ["aws_services.md"],
+      "expected_chunk_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ]
+    },
+    {
+      "id": "Q05",
+      "topic": "AWS",
+      "category": "cloud",
+      "question": "How does Amazon S3 store objects, and what are buckets, object keys and bucket policies?",
+      "expected_sources": ["aws_services.md"],
+      "expected_chunk_ids": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ]
+    },
+    {
+      "id": "Q06",
+      "topic": "AWS",
+      "category": "cloud",
+      "question": "What does AWS IAM control, and what are users, groups, roles and least privilege?",
+      "expected_sources": ["aws_services.md"],
+      "expected_chunk_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ]
+    },
+    {
+      "id": "Q07",
+      "topic": "AWS",
+      "category": "cloud",
+      "question": "Explain Amazon VPC subnets, internet gateways, NAT gateways and route tables.",
+      "expected_sources": ["aws_services.md"],
+      "expected_chunk_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ]
+    },
+    {
+      "id": "Q08",
+      "topic": "Azure",
+      "category": "cloud",
+      "question": "Explain Azure subscriptions, resource groups and virtual machines.",
+      "expected_sources": ["azure.md"],
+      "expected_chunk_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0001::a74b99de54"
+      ]
+    },
+    {
+      "id": "Q09",
+      "topic": "Azure",
+      "category": "cloud",
+      "question": "How do Azure storage accounts, containers and blobs work?",
+      "expected_sources": ["azure.md"],
+      "expected_chunk_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ]
+    },
+    {
+      "id": "Q10",
+      "topic": "Azure",
+      "category": "cloud",
+      "question": "Explain Azure role-based access control and virtual networks.",
+      "expected_sources": ["azure.md"],
+      "expected_chunk_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ]
+    },
+    {
+      "id": "Q11",
+      "topic": "Google Cloud",
+      "category": "cloud",
+      "question": "Explain Google Cloud projects, Compute Engine instances and machine types.",
+      "expected_sources": ["google_cloud.md"],
+      "expected_chunk_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ]
+    },
+    {
+      "id": "Q12",
+      "topic": "Google Cloud",
+      "category": "cloud",
+      "question": "How does Google Cloud IAM work with members, roles and service accounts?",
+      "expected_sources": ["google_cloud.md"],
+      "expected_chunk_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ]
+    },
+    {
+      "id": "Q13",
+      "topic": "Google Cloud",
+      "category": "cloud",
+      "question": "Explain Google Cloud VPC networking, subnets and firewall rules.",
+      "expected_sources": ["google_cloud.md"],
+      "expected_chunk_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ]
+    },
+    {
+      "id": "Q14",
+      "topic": "Linux",
+      "category": "devops",
+      "question": "Which Linux commands show disk space, memory usage and listening ports?",
+      "expected_sources": ["linux_commands.md"],
+      "expected_chunk_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ]
+    },
+    {
+      "id": "Q15",
+      "topic": "Linux",
+      "category": "devops",
+      "question": "How do I find files and search text in Linux?",
+      "expected_sources": ["linux_commands.md"],
+      "expected_chunk_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ]
+    },
+    {
+      "id": "Q16",
+      "topic": "Networking",
+      "category": "devops",
+      "question": "Explain DNS records such as A, AAAA and CNAME.",
+      "expected_sources": ["networking.md"],
+      "expected_chunk_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ]
+    },
+    {
+      "id": "Q17",
+      "topic": "Networking",
+      "category": "devops",
+      "question": "Explain load balancers, NAT and reverse proxies.",
+      "expected_sources": ["networking.md"],
+      "expected_chunk_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ]
+    },
+    {
+      "id": "Q18",
+      "topic": "Networking",
+      "category": "devops",
+      "question": "What is CIDR notation and which IPv4 ranges are private?",
+      "expected_sources": ["networking.md"],
+      "expected_chunk_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ]
+    },
+    {
+      "id": "Q19",
+      "topic": "Git and GitHub",
+      "category": "devops",
+      "question": "Explain the Git working tree, staging area and repository.",
+      "expected_sources": ["git_github.md"],
+      "expected_chunk_ids": [
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ]
+    },
+    {
+      "id": "Q20",
+      "topic": "Git and GitHub",
+      "category": "devops",
+      "question": "How do Git branches and GitHub pull requests work?",
+      "expected_sources": ["git_github.md"],
+      "expected_chunk_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ]
+    },
+    {
+      "id": "Q21",
+      "topic": "Docker",
+      "category": "devops",
+      "question": "Explain Docker images and containers, and list common Docker commands.",
+      "expected_sources": ["docker.md"],
+      "expected_chunk_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ]
+    },
+    {
+      "id": "Q22",
+      "topic": "Docker",
+      "category": "devops",
+      "question": "How do I run a container, map a port and build an image with a Dockerfile?",
+      "expected_sources": ["docker.md"],
+      "expected_chunk_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ]
+    },
+    {
+      "id": "Q23",
+      "topic": "Kubernetes",
+      "category": "devops",
+      "question": "Explain Kubernetes cluster parts and pods.",
+      "expected_sources": ["kubernetes.md"],
+      "expected_chunk_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ]
+    },
+    {
+      "id": "Q24",
+      "topic": "Kubernetes",
+      "category": "devops",
+      "question": "How do Kubernetes Deployments and Services work?",
+      "expected_sources": ["kubernetes.md"],
+      "expected_chunk_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ]
+    },
+    {
+      "id": "Q25",
+      "topic": "Kubernetes",
+      "category": "devops",
+      "question": "What are Kubernetes resource requests, limits and health checks?",
+      "expected_sources": ["kubernetes.md"],
+      "expected_chunk_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ]
+    },
+    {
+      "id": "Q26",
+      "topic": "CI/CD",
+      "category": "devops",
+      "question": "What are the stages of a typical CI/CD pipeline?",
+      "expected_sources": ["cicd.md"],
+      "expected_chunk_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ]
+    },
+    {
+      "id": "Q27",
+      "topic": "CI/CD",
+      "category": "devops",
+      "question": "Explain deployment strategies such as rolling, blue-green and canary.",
+      "expected_sources": ["cicd.md"],
+      "expected_chunk_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ]
+    },
+    {
+      "id": "Q28",
+      "topic": "GitHub Actions",
+      "category": "devops",
+      "question": "How does a GitHub Actions workflow test and build an application?",
+      "expected_sources": ["cicd.md"],
+      "expected_chunk_ids": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ]
+    },
+    {
+      "id": "Q29",
+      "topic": "Jenkins",
+      "category": "devops",
+      "question": "What are Jenkins jobs, agents and controller?",
+      "expected_sources": ["jenkins.md"],
+      "expected_chunk_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ]
+    },
+    {
+      "id": "Q30",
+      "topic": "CI/CD",
+      "category": "devops",
+      "question": "How should secrets be handled in CI/CD pipelines?",
+      "expected_sources": ["cicd.md", "jenkins.md", "security.md"],
+      "expected_chunk_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ]
+    },
+    {
+      "id": "Q31",
+      "topic": "Terraform",
+      "category": "devops",
+      "question": "Explain Terraform and the core workflow commands.",
+      "expected_sources": ["terraform.md"],
+      "expected_chunk_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ]
+    },
+    {
+      "id": "Q32",
+      "topic": "Terraform",
+      "category": "devops",
+      "question": "How does Terraform state work and why use a remote backend?",
+      "expected_sources": ["terraform.md"],
+      "expected_chunk_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ]
+    },
+    {
+      "id": "Q33",
+      "topic": "Monitoring",
+      "category": "devops",
+      "question": "Explain the golden signals and the main observability signals.",
+      "expected_sources": ["monitoring.md"],
+      "expected_chunk_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ]
+    },
+    {
+      "id": "Q34",
+      "topic": "Monitoring",
+      "category": "devops",
+      "question": "What are SLI, SLO and error budget?",
+      "expected_sources": ["monitoring.md"],
+      "expected_chunk_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ]
+    },
+    {
+      "id": "Q35",
+      "topic": "Monitoring",
+      "category": "devops",
+      "question": "Explain Prometheus metric types and Grafana dashboards.",
+      "expected_sources": ["monitoring.md"],
+      "expected_chunk_ids": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ]
+    },
+    {
+      "id": "Q36",
+      "topic": "Security and DevSecOps",
+      "category": "devops",
+      "question": "What is DevSecOps and least privilege?",
+      "expected_sources": ["security.md"],
+      "expected_chunk_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ]
+    },
+    {
+      "id": "Q37",
+      "topic": "Security and DevSecOps",
+      "category": "devops",
+      "question": "Explain container security and network security practices.",
+      "expected_sources": ["security.md"],
+      "expected_chunk_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ]
+    },
+    {
+      "id": "Q38",
+      "topic": "Security and DevSecOps",
+      "category": "devops",
+      "question": "How do you manage secrets and protect against injection?",
+      "expected_sources": ["security.md"],
+      "expected_chunk_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ]
+    }
+  ]
+}

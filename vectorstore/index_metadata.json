@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "collection": "cloud_devops",
+  "index_dir": "index",
+  "embedding_model": "models/gemini-embedding-001",
+  "embedding_dimension": 3072,
+  "chunks_file": "output/chunks.jsonl",
+  "chunks_sha256": "94304b91907df9be1b84d434cedd0080dd8f2228931ae770e219053f6aa92db2",
+  "chunks_count": 95,
+  "stored_chunks": 95,
+  "updated_at": "2026-12-21T13:55:56+00:00"
+}

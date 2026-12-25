@@ -1,0 +1,735 @@
+{
+  "mode": "real-generation",
+  "embeddings": "real: Gemini embedding service (models/gemini-embedding-001)",
+  "generation": "real: Gemini answer model from GEMINI_ANSWER_MODEL",
+  "response_length": "detailed",
+  "top_k": 4,
+  "questions_file": "C:\\Users\\Mahammad arshad\\.config\\freebuff-desktop\\local-projects\\e53aa449-5b73-4d3f-83ec-846ee0841335\\src\\evaluation\\test_questions.json",
+  "generated_at": "2026-12-23T13:47:34+00:00",
+  "question_count": 2,
+  "warmup_runs": 1,
+  "strategies": [
+    {
+      "strategy": "bm25",
+      "runs": 2,
+      "wall_ms": {
+        "count": 2.0,
+        "mean_ms": 2995.6158,
+        "median_ms": 2995.6158,
+        "p95_ms": 3290.2892,
+        "min_ms": 2700.9424,
+        "max_ms": 3290.2892
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 2.0,
+          "mean_ms": 15.7715,
+          "median_ms": 15.7715,
+          "p95_ms": 29.851,
+          "min_ms": 1.692,
+          "max_ms": 29.851
+        },
+        "rerank": {
+          "count": 2.0,
+          "mean_ms": 0.0035,
+          "median_ms": 0.0035,
+          "p95_ms": 0.005,
+          "min_ms": 0.002,
+          "max_ms": 0.005
+        },
+        "context": {
+          "count": 2.0,
+          "mean_ms": 4.0775,
+          "median_ms": 4.0775,
+          "p95_ms": 4.335,
+          "min_ms": 3.82,
+          "max_ms": 4.335
+        },
+        "generation": {
+          "count": 2.0,
+          "mean_ms": 2932.81,
+          "median_ms": 2932.81,
+          "p95_ms": 3245.413,
+          "min_ms": 2620.207,
+          "max_ms": 3245.413
+        },
+        "recommendations": {
+          "count": 2.0,
+          "mean_ms": 42.186,
+          "median_ms": 42.186,
+          "p95_ms": 46.659,
+          "min_ms": 37.713,
+          "max_ms": 46.659
+        },
+        "total": {
+          "count": 2.0,
+          "mean_ms": 2995.2155,
+          "median_ms": 2995.2155,
+          "p95_ms": 3289.545,
+          "min_ms": 2700.886,
+          "max_ms": 3289.545
+        }
+      },
+      "mean_context_tokens": 730.0,
+      "mean_prompt_tokens_estimate": 1358.5,
+      "mean_answer_tokens_estimate": 552.0,
+      "provider_token_totals": {
+        "input_tokens": 2976,
+        "output_tokens": 1078,
+        "total_tokens": 4054
+      }
+    },
+    {
+      "strategy": "semantic",
+      "runs": 2,
+      "wall_ms": {
+        "count": 2.0,
+        "mean_ms": 8941.7258,
+        "median_ms": 8941.7258,
+        "p95_ms": 12036.8428,
+        "min_ms": 5846.6089,
+        "max_ms": 12036.8428
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 2.0,
+          "mean_ms": 1443.3255,
+          "median_ms": 1443.3255,
+          "p95_ms": 1447.083,
+          "min_ms": 1439.568,
+          "max_ms": 1447.083
+        },
+        "rerank": {
+          "count": 2.0,
+          "mean_ms": 0.865,
+          "median_ms": 0.865,
+          "p95_ms": 0.976,
+          "min_ms": 0.754,
+          "max_ms": 0.976
+        },
+        "context": {
+          "count": 2.0,
+          "mean_ms": 4.7385,
+          "median_ms": 4.7385,
+          "p95_ms": 4.902,
+          "min_ms": 4.575,
+          "max_ms": 4.902
+        },
+        "generation": {
+          "count": 2.0,
+          "mean_ms": 7484.3935,
+          "median_ms": 7484.3935,
+          "p95_ms": 10583.087,
+          "min_ms": 4385.7,
+          "max_ms": 10583.087
+        },
+        "recommendations": {
+          "count": 2.0,
+          "mean_ms": 7.8435,
+          "median_ms": 7.8435,
+          "p95_ms": 8.021,
+          "min_ms": 7.666,
+          "max_ms": 8.021
+        },
+        "total": {
+          "count": 2.0,
+          "mean_ms": 8941.647,
+          "median_ms": 8941.647,
+          "p95_ms": 12036.754,
+          "min_ms": 5846.54,
+          "max_ms": 12036.754
+        }
+      },
+      "mean_context_tokens": 756.0,
+      "mean_prompt_tokens_estimate": 1384.5,
+      "mean_answer_tokens_estimate": 537.5,
+      "provider_token_totals": {
+        "input_tokens": 3025,
+        "output_tokens": 1053,
+        "total_tokens": 4078
+      }
+    },
+    {
+      "strategy": "topk",
+      "runs": 2,
+      "wall_ms": {
+        "count": 2.0,
+        "mean_ms": 3876.0581,
+        "median_ms": 3876.0581,
+        "p95_ms": 3987.1907,
+        "min_ms": 3764.9256,
+        "max_ms": 3987.1907
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 2.0,
+          "mean_ms": 14.5165,
+          "median_ms": 14.5165,
+          "p95_ms": 17.461,
+          "min_ms": 11.572,
+          "max_ms": 17.461
+        },
+        "rerank": {
+          "count": 2.0,
+          "mean_ms": 0.75,
+          "median_ms": 0.75,
+          "p95_ms": 0.811,
+          "min_ms": 0.689,
+          "max_ms": 0.811
+        },
+        "context": {
+          "count": 2.0,
+          "mean_ms": 4.07,
+          "median_ms": 4.07,
+          "p95_ms": 4.216,
+          "min_ms": 3.924,
+          "max_ms": 4.216
+        },
+        "generation": {
+          "count": 2.0,
+          "mean_ms": 3849.454,
+          "median_ms": 3849.454,
+          "p95_ms": 3963.321,
+          "min_ms": 3735.587,
+          "max_ms": 3963.321
+        },
+        "recommendations": {
+          "count": 2.0,
+          "mean_ms": 6.738,
+          "median_ms": 6.738,
+          "p95_ms": 6.903,
+          "min_ms": 6.573,
+          "max_ms": 6.903
+        },
+        "total": {
+          "count": 2.0,
+          "mean_ms": 3875.971,
+          "median_ms": 3875.971,
+          "p95_ms": 3987.108,
+          "min_ms": 3764.834,
+          "max_ms": 3987.108
+        }
+      },
+      "mean_context_tokens": 756.0,
+      "mean_prompt_tokens_estimate": 1384.5,
+      "mean_answer_tokens_estimate": 568.5,
+      "provider_token_totals": {
+        "input_tokens": 3033,
+        "output_tokens": 1114,
+        "total_tokens": 4147
+      }
+    },
+    {
+      "strategy": "metadata",
+      "runs": 2,
+      "wall_ms": {
+        "count": 2.0,
+        "mean_ms": 1589.3873,
+        "median_ms": 1589.3873,
+        "p95_ms": 2243.723,
+        "min_ms": 935.0516,
+        "max_ms": 2243.723
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 2.0,
+          "mean_ms": 14.4065,
+          "median_ms": 14.4065,
+          "p95_ms": 20.243,
+          "min_ms": 8.57,
+          "max_ms": 20.243
+        },
+        "rerank": {
+          "count": 2.0,
+          "mean_ms": 0.003,
+          "median_ms": 0.003,
+          "p95_ms": 0.003,
+          "min_ms": 0.003,
+          "max_ms": 0.003
+        },
+        "context": {
+          "count": 2.0,
+          "mean_ms": 4.6705,
+          "median_ms": 4.6705,
+          "p95_ms": 5.019,
+          "min_ms": 4.322,
+          "max_ms": 5.019
+        },
+        "generation": {
+          "count": 2.0,
+          "mean_ms": 1551.625,
+          "median_ms": 1551.625,
+          "p95_ms": 2221.43,
+          "min_ms": 881.82,
+          "max_ms": 2221.43
+        },
+        "recommendations": {
+          "count": 2.0,
+          "mean_ms": 18.0395,
+          "median_ms": 18.0395,
+          "p95_ms": 27.27,
+          "min_ms": 8.809,
+          "max_ms": 27.27
+        },
+        "total": {
+          "count": 2.0,
+          "mean_ms": 1589.3045,
+          "median_ms": 1589.3045,
+          "p95_ms": 2243.631,
+          "min_ms": 934.978,
+          "max_ms": 2243.631
+        }
+      },
+      "mean_context_tokens": 932.0,
+      "mean_prompt_tokens_estimate": 1560.5,
+      "mean_answer_tokens_estimate": 51.5,
+      "provider_token_totals": {
+        "input_tokens": 3409,
+        "output_tokens": 105,
+        "total_tokens": 3514
+      }
+    },
+    {
+      "strategy": "mmr",
+      "runs": 2,
+      "wall_ms": {
+        "count": 2.0,
+        "mean_ms": 3323.8358,
+        "median_ms": 3323.8358,
+        "p95_ms": 4801.9998,
+        "min_ms": 1845.6718,
+        "max_ms": 4801.9998
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 2.0,
+          "mean_ms": 73.7145,
+          "median_ms": 73.7145,
+          "p95_ms": 89.357,
+          "min_ms": 58.072,
+          "max_ms": 89.357
+        },
+        "rerank": {
+          "count": 2.0,
+          "mean_ms": 0.887,
+          "median_ms": 0.887,
+          "p95_ms": 0.944,
+          "min_ms": 0.83,
+          "max_ms": 0.944
+        },
+        "context": {
+          "count": 2.0,
+          "mean_ms": 4.4615,
+          "median_ms": 4.4615,
+          "p95_ms": 4.913,
+          "min_ms": 4.01,
+          "max_ms": 4.913
+        },
+        "generation": {
+          "count": 2.0,
+          "mean_ms": 3236.4085,
+          "median_ms": 3236.4085,
+          "p95_ms": 4700.797,
+          "min_ms": 1772.02,
+          "max_ms": 4700.797
+        },
+        "recommendations": {
+          "count": 2.0,
+          "mean_ms": 7.81,
+          "median_ms": 7.81,
+          "p95_ms": 9.221,
+          "min_ms": 6.399,
+          "max_ms": 9.221
+        },
+        "total": {
+          "count": 2.0,
+          "mean_ms": 3323.7585,
+          "median_ms": 3323.7585,
+          "p95_ms": 4801.929,
+          "min_ms": 1845.588,
+          "max_ms": 4801.929
+        }
+      },
+      "mean_context_tokens": 726.0,
+      "mean_prompt_tokens_estimate": 1354.5,
+      "mean_answer_tokens_estimate": 509.5,
+      "provider_token_totals": {
+        "input_tokens": 2982,
+        "output_tokens": 990,
+        "total_tokens": 3972
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "runs": 2,
+      "wall_ms": {
+        "count": 2.0,
+        "mean_ms": 2425.744,
+        "median_ms": 2425.744,
+        "p95_ms": 3228.2589,
+        "min_ms": 1623.2292,
+        "max_ms": 3228.2589
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 2.0,
+          "mean_ms": 36.9115,
+          "median_ms": 36.9115,
+          "p95_ms": 50.263,
+          "min_ms": 23.56,
+          "max_ms": 50.263
+        },
+        "rerank": {
+          "count": 2.0,
+          "mean_ms": 0.803,
+          "median_ms": 0.803,
+          "p95_ms": 0.847,
+          "min_ms": 0.759,
+          "max_ms": 0.847
+        },
+        "context": {
+          "count": 2.0,
+          "mean_ms": 5.555,
+          "median_ms": 5.555,
+          "p95_ms": 6.588,
+          "min_ms": 4.522,
+          "max_ms": 6.588
+        },
+        "generation": {
+          "count": 2.0,
+          "mean_ms": 2375.293,
+          "median_ms": 2375.293,
+          "p95_ms": 3165.04,
+          "min_ms": 1585.546,
+          "max_ms": 3165.04
+        },
+        "recommendations": {
+          "count": 2.0,
+          "mean_ms": 6.6365,
+          "median_ms": 6.6365,
+          "p95_ms": 7.022,
+          "min_ms": 6.251,
+          "max_ms": 7.022
+        },
+        "total": {
+          "count": 2.0,
+          "mean_ms": 2425.654,
+          "median_ms": 2425.654,
+          "p95_ms": 3228.173,
+          "min_ms": 1623.135,
+          "max_ms": 3228.173
+        }
+      },
+      "mean_context_tokens": 756.0,
+      "mean_prompt_tokens_estimate": 1384.5,
+      "mean_answer_tokens_estimate": 488.0,
+      "provider_token_totals": {
+        "input_tokens": 3025,
+        "output_tokens": 951,
+        "total_tokens": 3976
+      }
+    }
+  ],
+  "runs": [
+    {
+      "question_id": "Q01",
+      "strategy": "bm25",
+      "wall_ms": 2700.94239996979,
+      "timings_ms": {
+        "retrieval": 29.851,
+        "rerank": 0.005,
+        "context": 3.82,
+        "generation": 2620.207,
+        "recommendations": 46.659,
+        "total": 2700.886
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 686,
+      "prompt_tokens_estimate": 1318,
+      "answer_tokens_estimate": 697,
+      "provider_token_usage": {
+        "input_tokens": 1451,
+        "output_tokens": 679,
+        "total_tokens": 2130
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "semantic",
+      "wall_ms": 12036.84279997833,
+      "timings_ms": {
+        "retrieval": 1439.568,
+        "rerank": 0.976,
+        "context": 4.902,
+        "generation": 10583.087,
+        "recommendations": 7.666,
+        "total": 12036.754
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 596,
+      "provider_token_usage": {
+        "input_tokens": 1517,
+        "output_tokens": 579,
+        "total_tokens": 2096
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "topk",
+      "wall_ms": 3764.9255999713205,
+      "timings_ms": {
+        "retrieval": 17.461,
+        "rerank": 0.811,
+        "context": 3.924,
+        "generation": 3735.587,
+        "recommendations": 6.573,
+        "total": 3764.834
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 750,
+      "provider_token_usage": {
+        "input_tokens": 1521,
+        "output_tokens": 725,
+        "total_tokens": 2246
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "metadata",
+      "wall_ms": 935.0515999831259,
+      "timings_ms": {
+        "retrieval": 20.243,
+        "rerank": 0.003,
+        "context": 5.019,
+        "generation": 881.82,
+        "recommendations": 27.27,
+        "total": 934.978
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1564,
+      "answer_tokens_estimate": 85,
+      "provider_token_usage": {
+        "input_tokens": 1709,
+        "output_tokens": 87,
+        "total_tokens": 1796
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "mmr",
+      "wall_ms": 4801.999799965415,
+      "timings_ms": {
+        "retrieval": 89.357,
+        "rerank": 0.83,
+        "context": 4.01,
+        "generation": 4700.797,
+        "recommendations": 6.399,
+        "total": 4801.929
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 696,
+      "prompt_tokens_estimate": 1328,
+      "answer_tokens_estimate": 724,
+      "provider_token_usage": {
+        "input_tokens": 1470,
+        "output_tokens": 699,
+        "total_tokens": 2169
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "hybrid",
+      "wall_ms": 3228.258899995126,
+      "timings_ms": {
+        "retrieval": 50.263,
+        "rerank": 0.847,
+        "context": 4.522,
+        "generation": 3165.04,
+        "recommendations": 7.022,
+        "total": 3228.173
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 655,
+      "provider_token_usage": {
+        "input_tokens": 1517,
+        "output_tokens": 634,
+        "total_tokens": 2151
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "bm25",
+      "wall_ms": 3290.2892000274733,
+      "timings_ms": {
+        "retrieval": 1.692,
+        "rerank": 0.002,
+        "context": 4.335,
+        "generation": 3245.413,
+        "recommendations": 37.713,
+        "total": 3289.545
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 774,
+      "prompt_tokens_estimate": 1399,
+      "answer_tokens_estimate": 407,
+      "provider_token_usage": {
+        "input_tokens": 1525,
+        "output_tokens": 399,
+        "total_tokens": 1924
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "semantic",
+      "wall_ms": 5846.60889999941,
+      "timings_ms": {
+        "retrieval": 1447.083,
+        "rerank": 0.754,
+        "context": 4.575,
+        "generation": 4385.7,
+        "recommendations": 8.021,
+        "total": 5846.54
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 479,
+      "provider_token_usage": {
+        "input_tokens": 1508,
+        "output_tokens": 474,
+        "total_tokens": 1982
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "topk",
+      "wall_ms": 3987.1907000197098,
+      "timings_ms": {
+        "retrieval": 11.572,
+        "rerank": 0.689,
+        "context": 4.216,
+        "generation": 3963.321,
+        "recommendations": 6.903,
+        "total": 3987.108
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 387,
+      "provider_token_usage": {
+        "input_tokens": 1512,
+        "output_tokens": 389,
+        "total_tokens": 1901
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "metadata",
+      "wall_ms": 2243.7229999923147,
+      "timings_ms": {
+        "retrieval": 8.57,
+        "rerank": 0.003,
+        "context": 4.322,
+        "generation": 2221.43,
+        "recommendations": 8.809,
+        "total": 2243.631
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1557,
+      "answer_tokens_estimate": 18,
+      "provider_token_usage": {
+        "input_tokens": 1700,
+        "output_tokens": 18,
+        "total_tokens": 1718
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "mmr",
+      "wall_ms": 1845.6717999652028,
+      "timings_ms": {
+        "retrieval": 58.072,
+        "rerank": 0.944,
+        "context": 4.913,
+        "generation": 1772.02,
+        "recommendations": 9.221,
+        "total": 1845.588
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 295,
+      "provider_token_usage": {
+        "input_tokens": 1512,
+        "output_tokens": 291,
+        "total_tokens": 1803
+      },
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "hybrid",
+      "wall_ms": 1623.2291999622248,
+      "timings_ms": {
+        "retrieval": 23.56,
+        "rerank": 0.759,
+        "context": 6.588,
+        "generation": 1585.546,
+        "recommendations": 6.251,
+        "total": 1623.135
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 321,
+      "provider_token_usage": {
+        "input_tokens": 1508,
+        "output_tokens": 317,
+        "total_tokens": 1825
+      },
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,1799 @@
+{
+  "mode": "mock",
+  "embeddings": "mock: deterministic hash embeddings",
+  "generation": "mock: _MockAnswerLLM",
+  "generated_at": "2026-12-23T13:59:20+00:00",
+  "rubric_version": "1.0",
+  "strategy": "hybrid",
+  "top_k": 4,
+  "response_length": "medium",
+  "question_count": 12,
+  "automated_pass_count": 0,
+  "automated_fail_count": 12,
+  "answerable_count": 10,
+  "answerable_automated_pass": 0,
+  "out_of_kb_count": 2,
+  "out_of_kb_insufficient_count": 0,
+  "results": [
+    {
+      "id": "A01",
+      "topic": "Docker",
+      "question": "Explain Docker images and containers. Include the relationship between an image, a Dockerfile and a container.",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_docker.md::recursive::0000::10ad0dd55d",
+          "source": "docker.md",
+          "source_path": "data/devops/docker.md",
+          "title": "Docker Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 7.1551,
+          "original_score": 0.0164,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+          "source": "docker.md",
+          "source_path": "data/devops/docker.md",
+          "title": "Docker Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 6.1511,
+          "original_score": 0.0161,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_networking.md::recursive::0006::e5cd577441",
+          "source": "networking.md",
+          "source_path": "data/devops/networking.md",
+          "title": "Networking Basics for Cloud and DevOps",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 1.12,
+          "original_score": 0.0164,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0004::64970bb143",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0161,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_docker.md::recursive::0000::10ad0dd55d",
+          "source": "docker.md",
+          "title": "Docker Basics",
+          "text": "# Docker Basics\n\nDocker packages an application and its dependencies into an image. A container\nis a running instance of that image. Containers share the host kernel, so they\nstart quickly and use less memory than a virtual machine.\n\n## Images and containers\n\n- **Image** - a read-only template built from a Dockerfile.\n- **Container** - a running or stopped instance of an image.\n- **Registry** - a place that stores images, for example Docker Hub.\n- **Volume** - persistent storage outside the container filesystem.\n- **Network** - a private network that connects containers.\n\nA container is disposable. Store important data in a volume, never inside the\ncontainer.\n\n## Common commands"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+          "source": "docker.md",
+          "title": "Docker Basics",
+          "text": "## Common commands\n\n```bash\ndocker version                     # client and server versions\ndocker info                        # engine details\ndocker images                      # local images\ndocker ps                          # running containers\ndocker ps -a                       # all containers, also stopped ones\n\ndocker pull nginx:1.27             # download an image\ndocker run -d -p 8080:80 nginx:1.27  # start nginx in the background\ndocker logs -f <container_id>      # follow container logs\ndocker stop <container_id>         # stop a container\ndocker rm <container_id>           # remove a stopped container\ndocker rmi nginx:1.27              # remove an image\n```"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_networking.md::recursive::0006::e5cd577441",
+          "source": "networking.md",
+          "title": "Networking Basics for Cloud and DevOps",
+          "text": "Set health checks to a cheap endpoint such as `/healthz` that returns 200 only\nwhen the service can do its job. A health check that always returns 200 hides\nreal failures.\n\n## TLS and certificates\n\nTLS encrypts traffic between a client and a server. HTTPS is HTTP inside TLS.\nThe server presents a certificate signed by a certificate authority (CA).\n\n- Keep certificates valid and renew them before they expire. Let's Encrypt\n  certificates last 90 days; automation avoids surprises.\n- Terminate TLS at the load balancer or reverse proxy, or inside the app.\n- Use TLS 1.2 or newer.\n- The certificate must match the host name the client requests.\n- A self-signed certificate causes client errors unless the client trusts it."
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0004::64970bb143",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "Prefer roles over access keys. If you must use keys, rotate them and never\ncommit them to Git.\n\n## Amazon VPC\n\nVPC (Virtual Private Cloud) is your private network inside AWS.\n\n### Key ideas\n\n- **CIDR block** - the IP range of the VPC, for example `10.0.0.0/16`.\n- **Subnet** - a smaller range inside one availability zone.\n- **Public subnet** - has a route to an internet gateway.\n- **Private subnet** - has no direct route to the internet.\n- **Internet gateway** - connects the VPC to the internet.\n- **NAT gateway** - lets private subnets reach the internet for updates.\n- **Route table** - rules that decide where traffic goes.\n- **Security group** - stateful firewall for resources such as EC2."
+        }
+      ],
+      "checks": {
+        "question_id": "A01",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 2943.023,
+        "rerank": 1.02,
+        "context": 4.946,
+        "generation": 165.025,
+        "recommendations": 35.074,
+        "total": 3149.976
+      },
+      "token_usage": {
+        "context_tokens": 775,
+        "prompt_tokens_estimate": 1378,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 3150.067,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A02",
+      "topic": "AWS",
+      "question": "What is Amazon EC2, and what are AMIs and security groups?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 2.7034,
+          "original_score": 0.0164,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0005::386f00c719",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 1.3075,
+          "original_score": 0.0284,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_security.md::recursive::0002::e47e2699ba",
+          "source": "security.md",
+          "source_path": "data/devops/security.md",
+          "title": "DevSecOps Security Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 1.0329,
+          "original_score": 0.0306,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_cicd.md::recursive::0007::0d69de037b",
+          "source": "cicd.md",
+          "source_path": "data/devops/cicd.md",
+          "title": "CI/CD Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0275,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "# Core AWS Services\n\nThis guide explains the AWS services that beginners meet first: EC2, S3, IAM,\nVPC and CloudWatch. All examples are safe to read. Do not run commands that\ncreate billable resources without checking your account limits.\n\n## Amazon EC2\n\nEC2 (Elastic Compute Cloud) provides virtual servers, called instances.\n\n### Key ideas\n\n- **AMI** - Amazon Machine Image, the template used to start an instance.\n- **Instance type** - the CPU and memory size, for example `t3.micro`.\n- **Key pair** - the SSH key used to log in to a Linux instance.\n- **Security group** - a virtual firewall that controls inbound and outbound\n  traffic.\n- **Elastic IP** - a fixed public IPv4 address.\n\n### Create and connect to an instance"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0005::386f00c719",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "A typical beginner design uses two public subnets and two private subnets, one\nof each in two availability zones.\n\n## Amazon CloudWatch\n\nCloudWatch collects metrics, logs and alarms.\n\n### Key ideas\n\n- **Metric** - a time series such as CPU utilization.\n- **Log group** - a container for log streams.\n- **Alarm** - a rule that changes state when a metric crosses a threshold.\n- **Dashboard** - a page with graphs for a team.\n\n```bash\n# Show a metric for one instance (read-only)\naws cloudwatch get-metric-statistics \\\n  --namespace AWS/EC2 \\\n  --metric-name CPUUtilization \\\n  --dimensions Name=InstanceId,Value=i-0123456789abcdef0 \\\n  --start-time 2026-01-01T00:00:00Z \\\n  --end-time 2026-01-01T01:00:00Z \\\n  --period 300 \\\n  --statistics Average\n```"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_security.md::recursive::0002::e47e2699ba",
+          "source": "security.md",
+          "title": "DevSecOps Security Basics",
+          "text": "## Supply chain and dependency security\n\nYour application includes third-party packages and base images. Treat them as\ncode you trust.\n\n- Pin direct dependency versions and use a lockfile.\n- Scan dependencies for known vulnerabilities on every build.\n- Update dependencies on a schedule; do not wait for a critical alert.\n- Build container images from small, trusted base images and scan them.\n- Generate an SBOM (software bill of materials) so you know what is inside.\n- Verify package sources. Be careful with typosquatted package names.\n\n## Container security"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_cicd.md::recursive::0007::0d69de037b",
+          "source": "cicd.md",
+          "title": "CI/CD Basics",
+          "text": "Rolling and canary need backward-compatible APIs and database changes.\n\n## Good pipeline habits\n\n- Keep pipeline time short. Cache dependencies and split slow tests.\n- Make tests deterministic. A flaky test that fails randomly destroys trust.\n- Show the commit SHA, test results and artifact version in the run summary.\n- Send failure alerts to the people who own the service.\n- Record who deployed what, and when.\n- Test rollback, not only deployment. A rollback path that was never run is\n  not known to work."
+        }
+      ],
+      "checks": {
+        "question_id": "A02",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 1,
+        "grounding_heuristic_ratio": 0.5,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 28.229,
+        "rerank": 0.813,
+        "context": 4.023,
+        "generation": 3.25,
+        "recommendations": 27.389,
+        "total": 64.04
+      },
+      "token_usage": {
+        "context_tokens": 755,
+        "prompt_tokens_estimate": 1352,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 64.238,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A03",
+      "topic": "Kubernetes",
+      "question": "Explain Kubernetes pods and Deployments.",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+          "source": "kubernetes.md",
+          "source_path": "data/devops/kubernetes.md",
+          "title": "Kubernetes Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 3.406,
+          "original_score": 0.0164,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+          "source": "jenkins.md",
+          "source_path": "data/devops/jenkins.md",
+          "title": "Jenkins and CI/CD",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.03,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0282,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0272,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+          "source": "kubernetes.md",
+          "title": "Kubernetes Basics",
+          "text": "# Kubernetes Basics\n\nKubernetes runs containers on a cluster of machines. It restarts failed\ncontainers, spreads them across nodes and scales them on demand.\n\n## Cluster parts\n\n- **Control plane** - the API server, scheduler and controller manager.\n- **Node** - a worker machine that runs pods.\n- **kubelet** - the agent on each node.\n- **etcd** - the key-value store with the cluster state.\n\n## Objects\n\n### Pod\n\nA pod is the smallest deployable unit. It holds one or more containers that\nshare a network address and storage.\n\n```bash\nkubectl get pods\nkubectl describe pod my-pod        # events and configuration details\nkubectl logs my-pod                # container log\nkubectl exec -it my-pod -- sh      # shell inside the pod\n```\n\n### Deployment"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+          "source": "jenkins.md",
+          "title": "Jenkins and CI/CD",
+          "text": "# Jenkins and CI/CD\n\nCI/CD means continuous integration and continuous delivery. Every code change\nis built, tested and prepared for release automatically.\n\n## CI and CD\n\n- **Continuous integration (CI)** - merge often, build and test each change.\n- **Continuous delivery (CD)** - every passing build can be released with one\n  click.\n- **Continuous deployment** - every passing build is released automatically.\n\n## Why it matters\n\nManual releases are slow and easy to get wrong. Automation gives you:\n\n- fast feedback on every commit;\n- the same build steps for every developer;\n- a test result that reviewers can trust;\n- smaller releases, which are easier to roll back.\n\n## Jenkins basics"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## Service models\n\n### IaaS (Infrastructure as a Service)\n\nThe provider gives you virtual machines, storage and networks. You install the\noperating system packages, the runtime and the application. Amazon EC2 is a\ncommon example. IaaS gives the most control and the most responsibility.\n\n### PaaS (Platform as a Service)\n\nThe provider runs the operating system and the runtime. You upload code and\nthe platform starts it. You do not manage servers. Examples are AWS\nElastic Beanstalk and Azure App Service.\n\n### SaaS (Software as a Service)\n\nThe provider runs the complete application. You only use it through a browser\nor an API. Examples are Gmail, Slack and Microsoft 365.\n\n## Deployment models"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "# Cloud Computing Basics\n\nCloud computing means using computing resources over the internet instead of\nowning and running your own servers. The cloud provider owns the hardware.\nYou rent what you need and pay for what you use.\n\n## Why teams use the cloud\n\n- **No hardware purchase** - you can start in minutes instead of weeks.\n- **Elastic capacity** - add servers during a busy period and remove them later.\n- **Pay as you go** - you pay for used hours, storage and network traffic.\n- **Global reach** - deploy the same application in several countries.\n- **Managed services** - the provider handles backups, patching and scaling.\n\n## Service models\n\n### IaaS (Infrastructure as a Service)"
+        }
+      ],
+      "checks": {
+        "question_id": "A03",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 25.647,
+        "rerank": 0.708,
+        "context": 4.289,
+        "generation": 1.389,
+        "recommendations": 25.972,
+        "total": 58.22
+      },
+      "token_usage": {
+        "context_tokens": 794,
+        "prompt_tokens_estimate": 1384,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 58.277,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A04",
+      "topic": "CI/CD",
+      "question": "What are the stages of a typical CI/CD pipeline?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_cicd.md::recursive::0001::54127b333d",
+          "source": "cicd.md",
+          "source_path": "data/devops/cicd.md",
+          "title": "CI/CD Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 4.4111,
+          "original_score": 0.0294,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+          "source": "linux_commands.md",
+          "source_path": "data/devops/linux_commands.md",
+          "title": "Linux Commands for DevOps",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.8925,
+          "original_score": 0.0294,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_linux_commands.md::recursive::0004::905e3b0a9e",
+          "source": "linux_commands.md",
+          "source_path": "data/devops/linux_commands.md",
+          "title": "Linux Commands for DevOps",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.7917,
+          "original_score": 0.0272,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0267,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_cicd.md::recursive::0001::54127b333d",
+          "source": "cicd.md",
+          "title": "CI/CD Basics",
+          "text": "## Pipeline stages\n\nA typical pipeline runs these stages in order:\n\n1. **Checkout** - get the exact commit from the repository.\n2. **Install** - restore a lockfile and install dependencies.\n3. **Lint and format check** - catch style and obvious errors early.\n4. **Unit tests** - fast tests with no external dependencies.\n5. **Build** - create a wheel, binary or container image.\n6. **Security scan** - scan dependencies, code and the image.\n7. **Publish** - push the image or package to a registry.\n8. **Deploy** - apply the new version to staging, then production.\n9. **Verify** - run a smoke test or health check after deploy.\n10. **Rollback** - return to the previous known-good version if verify fails."
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+          "source": "linux_commands.md",
+          "title": "Linux Commands for DevOps",
+          "text": "# Linux Commands for DevOps\n\nLinux is the base of most cloud servers and containers. These commands are\nsafe to explore on a test machine. Commands that change or delete data are\nmarked clearly.\n\n## Where am I?\n\n```bash\npwd                 # print the current directory\nls -la              # list files, including hidden files, with details\ncd /var/log         # change directory\ncd ..               # go up one level\n```\n\n## Look at files\n\n```bash\ncat notes.txt           # print the whole file\nless /var/log/syslog    # read a file page by page, q to quit\nhead -n 20 file.txt     # first 20 lines\ntail -n 20 file.txt     # last 20 lines\ntail -f app.log         # follow a log file as it grows, Ctrl+C to stop\nwc -l file.txt          # count lines\n```\n\n## Find files and text"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_linux_commands.md::recursive::0004::905e3b0a9e",
+          "source": "linux_commands.md",
+          "title": "Linux Commands for DevOps",
+          "text": "## Package management\n\n```bash\n# Debian and Ubuntu\nsudo apt update\nsudo apt install nginx\n\n# Red Hat, Fedora and Amazon Linux\nsudo dnf install nginx\n```\n\n`apt update` only refreshes the package list. `apt install` changes the system.\n\n## Useful habits\n\n- Quote paths that contain spaces: `cd \"my folder\"`.\n- Check the command before you run it with `sudo`.\n- Use `--dry-run` when a tool offers it.\n- Read the manual page: `man ls`."
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## Key terms\n\n| Term | Meaning |\n| --- | --- |\n| Instance | One virtual server |\n| Bucket | A storage container for objects |\n| Region | A geographic location of cloud resources |\n| Availability zone | An isolated data centre group inside a region |\n| Scaling | Adding or removing capacity |\n| Egress | Data that leaves the cloud network |\n\n## What to learn next\n\nStart with one provider, usually AWS, and learn compute, storage, identity and\nnetworking in that order. Then learn monitoring, because you cannot operate\nwhat you cannot see."
+        }
+      ],
+      "checks": {
+        "question_id": "A04",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 1,
+        "grounding_heuristic_ratio": 0.5,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 25.948,
+        "rerank": 0.746,
+        "context": 5.168,
+        "generation": 1.652,
+        "recommendations": 50.501,
+        "total": 84.277
+      },
+      "token_usage": {
+        "context_tokens": 775,
+        "prompt_tokens_estimate": 1371,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 84.362,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A05",
+      "topic": "Terraform",
+      "question": "How do the Terraform workflow and Terraform state work?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0001::a27531b843",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 1.7407,
+          "original_score": 0.029,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_cicd.md::recursive::0004::ca5f844682",
+          "source": "cicd.md",
+          "source_path": "data/devops/cicd.md",
+          "title": "CI/CD Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.3974,
+          "original_score": 0.0264,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0003::400d47f47e",
+          "source": "kubernetes.md",
+          "source_path": "data/devops/kubernetes.md",
+          "title": "Kubernetes Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.3492,
+          "original_score": 0.0278,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.325,
+          "original_score": 0.0265,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0001::a27531b843",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "### Create and connect to an instance\n\n```bash\n# List your instances (read-only)\naws ec2 describe-instances --query \"Reservations[].Instances[].{Id:InstanceId,State:State.Name}\"\n\n# Connect to a Linux instance over SSH\nssh -i my-key.pem ec2-user@203.0.113.10\n```\n\nAlways restrict SSH access to your own IP address. Never open port 22 to\n`0.0.0.0/0` on an internet-facing server.\n\n## Amazon S3\n\nS3 (Simple Storage Service) stores objects in buckets. An object is a file plus\nmetadata. A bucket name is globally unique.\n\n### Key ideas"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_cicd.md::recursive::0004::ca5f844682",
+          "source": "cicd.md",
+          "title": "CI/CD Basics",
+          "text": "## Example: Jenkinsfile stages\n\n```groovy\npipeline {\n  agent any\n  stages {\n    stage('Install') {\n      steps { sh 'python -m pip install -r requirements.txt' }\n    }\n    stage('Test') {\n      steps { sh 'python -m pytest -q' }\n    }\n    stage('Build') {\n      steps { sh 'docker build -t my-app:${GIT_COMMIT} .' }\n    }\n    stage('Deploy staging') {\n      when { branch 'main' }\n      steps { sh './scripts/deploy.sh staging' }\n    }\n  }\n}\n```\n\nJenkins needs plugins for credentials and pipeline steps. Keep the Jenkins\ncontroller free of build work: run jobs on agents.\n\n## Secrets in pipelines"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0003::400d47f47e",
+          "source": "kubernetes.md",
+          "title": "Kubernetes Basics",
+          "text": "Namespaces separate resources inside one cluster, for example `dev`, `staging`\nand `production`.\n\n```bash\nkubectl get namespaces\nkubectl get pods -n staging\nkubectl config set-context --current --namespace=dev\n```\n\n## Useful commands\n\n```bash\nkubectl cluster-info\nkubectl get nodes\nkubectl get all\nkubectl apply -f manifests/\nkubectl delete -f manifests/\nkubectl top pods                   # needs metrics-server\nkubectl get events --sort-by=.lastTimestamp\n```\n\nAlways set the namespace explicitly when you work with more than one\nenvironment. An apply in the wrong namespace is a common mistake.\n\n## Resource requests and limits\n\n```yaml\nresources:\n  requests:\n    cpu: \"100m\"\n    memory: \"128Mi\"\n  limits:\n    cpu: \"500m\"\n    memory: \"256Mi\"\n```"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## Deployment models\n\n- **Public cloud** - resources are shared between many customers, but isolated.\n- **Private cloud** - resources are used by one organisation only.\n- **Hybrid cloud** - private and public clouds work together.\n- **Multi-cloud** - one company uses two or more cloud providers.\n\n## Regions and availability zones\n\nA **region** is a geographic area, for example `eu-west-1` in Ireland. Each\nregion contains several **availability zones** (AZs). An AZ is one or more\ndata centres with independent power and network.\n\nTo survive a data centre failure, place copies of your application in at least\ntwo AZs. This is called a multi-AZ design. It costs more, but the service keeps\nrunning when one AZ fails.\n\n## The shared responsibility model"
+        }
+      ],
+      "checks": {
+        "question_id": "A05",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 24.882,
+        "rerank": 0.957,
+        "context": 5.133,
+        "generation": 1.6,
+        "recommendations": 23.847,
+        "total": 56.75
+      },
+      "token_usage": {
+        "context_tokens": 821,
+        "prompt_tokens_estimate": 1415,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 56.825,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A06",
+      "topic": "Monitoring",
+      "question": "What are the golden signals in monitoring?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+          "source": "monitoring.md",
+          "source_path": "data/devops/monitoring.md",
+          "title": "Monitoring and Observability",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 2.361,
+          "original_score": 0.0161,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_monitoring.md::recursive::0001::e00e6082af",
+          "source": "monitoring.md",
+          "source_path": "data/devops/monitoring.md",
+          "title": "Monitoring and Observability",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 1.995,
+          "original_score": 0.0164,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+          "source": "git_github.md",
+          "source_path": "data/devops/git_github.md",
+          "title": "Git and GitHub",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0164,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+          "source": "git_github.md",
+          "source_path": "data/devops/git_github.md",
+          "title": "Git and GitHub",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0161,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+          "source": "monitoring.md",
+          "title": "Monitoring and Observability",
+          "text": "# Monitoring and Observability\n\nMonitoring tells you whether a system is healthy. Observability helps you\nanswer why it is not healthy. The three main signals are metrics, logs and\ntraces.\n\n## Metrics, logs and traces\n\n- **Metric** - a number recorded over time, such as request count, error rate,\n  CPU usage or latency. Cheap to store and good for graphs and alerts.\n- **Log** - a timestamped text record of one event. Good for details and\n  debugging, expensive at high volume.\n- **Trace** - the path of one request through several services, split into\n  spans. Shows where time is spent and which call failed.\n- **Event / audit log** - a record of a change, such as a deployment or a\n  permission change."
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_monitoring.md::recursive::0001::e00e6082af",
+          "source": "monitoring.md",
+          "title": "Monitoring and Observability",
+          "text": "Use metrics to detect a problem, traces to locate the slow service and logs\nto see the exact error.\n\n## Golden signals\n\nWatch these four things for every service:\n\n1. **Latency** - how long requests take. Separate success from failure;\n   fast errors are not healthy.\n2. **Traffic** - requests per second or jobs per minute.\n3. **Errors** - failed requests, exceptions and wrong responses.\n4. **Saturation** - how full the resources are: CPU, memory, disk, queue\n   length and connection pool.\n\nAlso track availability and, for batch jobs, how old the last successful run\nis.\n\n## SLI, SLO and error budget"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+          "source": "git_github.md",
+          "title": "Git and GitHub",
+          "text": "## Branches\n\n```bash\ngit switch -c feature/login        # create and switch to a branch\ngit switch main                    # go back to main\ngit branch -a                      # list local and remote branches\ngit merge feature/login            # merge the branch into the current one\ngit branch -d feature/login        # delete a merged branch\n```\n\nKeep branches short-lived. Merge small changes often to reduce conflicts.\n\n## Remotes and GitHub\n\n```bash\ngit remote add origin git@github.com:user/repo.git\ngit remote -v\ngit fetch origin                   # download changes, do not merge\ngit pull --rebase origin main      # fetch and replay your commits on top\ngit push -u origin main            # first push of a branch\ngit push                           # later pushes\n```"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+          "source": "git_github.md",
+          "title": "Git and GitHub",
+          "text": "## The three areas\n\n1. **Working tree** - the files on disk.\n2. **Staging area** - changes prepared for the next commit.\n3. **Repository** - committed history.\n\n```bash\ngit diff                   # working tree vs staging area\ngit diff --staged          # staging area vs last commit\ngit add file.py            # stage one file\ngit restore file.py        # discard changes in the working tree\n```\n\n`git restore` deletes uncommitted changes. Use `git stash` if you may need the\nchanges later.\n\n## History\n\n```bash\ngit log --oneline --graph --all    # compact history graph\ngit show HEAD                      # details of the last commit\ngit blame file.py                  # who changed each line\ngit diff main..feature             # difference between two branches\n```\n\n## Branches"
+        }
+      ],
+      "checks": {
+        "question_id": "A06",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 25.765,
+        "rerank": 0.721,
+        "context": 4.4,
+        "generation": 1.595,
+        "recommendations": 29.502,
+        "total": 62.237
+      },
+      "token_usage": {
+        "context_tokens": 805,
+        "prompt_tokens_estimate": 1397,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 62.329,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A07",
+      "topic": "Linux",
+      "question": "Which Linux commands check disk space, memory and listening ports?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 3.5323,
+          "original_score": 0.0313,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_azure.md::recursive::0006::799047224b",
+          "source": "azure.md",
+          "source_path": "data/cloud/azure.md",
+          "title": "Core Azure Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 1.9801,
+          "original_score": 0.0258,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_networking.md::recursive::0004::71fd27ec00",
+          "source": "networking.md",
+          "source_path": "data/devops/networking.md",
+          "title": "Networking Basics for Cloud and DevOps",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.9629,
+          "original_score": 0.0303,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+          "source": "jenkins.md",
+          "source_path": "data/devops/jenkins.md",
+          "title": "Jenkins and CI/CD",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0289,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "# Core AWS Services\n\nThis guide explains the AWS services that beginners meet first: EC2, S3, IAM,\nVPC and CloudWatch. All examples are safe to read. Do not run commands that\ncreate billable resources without checking your account limits.\n\n## Amazon EC2\n\nEC2 (Elastic Compute Cloud) provides virtual servers, called instances.\n\n### Key ideas\n\n- **AMI** - Amazon Machine Image, the template used to start an instance.\n- **Instance type** - the CPU and memory size, for example `t3.micro`.\n- **Key pair** - the SSH key used to log in to a Linux instance.\n- **Security group** - a virtual firewall that controls inbound and outbound\n  traffic.\n- **Elastic IP** - a fixed public IPv4 address.\n\n### Create and connect to an instance"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_azure.md::recursive::0006::799047224b",
+          "source": "azure.md",
+          "title": "Core Azure Services",
+          "text": "A common beginner design uses a public subnet for the load balancer and\nprivate subnets for the application and database. Allow only the ports the\napplication needs.\n\n## Azure Monitor\n\nAzure Monitor collects metrics, logs and alerts.\n\n- **Metrics** - numeric values such as CPU percentage over time.\n- **Log Analytics workspace** - stores queryable logs.\n- **Alert rule** - runs a query or metric check and triggers an action.\n- **Action group** - the email, SMS or webhook used by an alert.\n\n```bash\n# Show recent activity in one resource group (read-only)\naz monitor activity-log list --resource-group rg-demo --output table"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_networking.md::recursive::0004::71fd27ec00",
+          "source": "networking.md",
+          "title": "Networking Basics for Cloud and DevOps",
+          "text": "## Firewalls, security groups and network ACLs\n\nCloud firewalls and security groups control which traffic is allowed. A rule\nusually has:\n\n- direction: inbound or outbound;\n- protocol and port range;\n- source or destination address range;\n- priority or order;\n- an allow or deny action;\n- a target such as a subnet, network tag or security group.\n\nDefault-deny inbound is a good starting point. Open only the ports the\napplication needs, and restrict administrative ports to a known address or a\nbastion. Do not open SSH (22) or RDP (3389) or databases to the whole\ninternet. A stateful firewall remembers allowed connections, so the reply\ntraffic does not need a separate rule.\n\n## Load balancers, NAT and reverse proxies"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+          "source": "jenkins.md",
+          "title": "Jenkins and CI/CD",
+          "text": "# Jenkins and CI/CD\n\nCI/CD means continuous integration and continuous delivery. Every code change\nis built, tested and prepared for release automatically.\n\n## CI and CD\n\n- **Continuous integration (CI)** - merge often, build and test each change.\n- **Continuous delivery (CD)** - every passing build can be released with one\n  click.\n- **Continuous deployment** - every passing build is released automatically.\n\n## Why it matters\n\nManual releases are slow and easy to get wrong. Automation gives you:\n\n- fast feedback on every commit;\n- the same build steps for every developer;\n- a test result that reviewers can trust;\n- smaller releases, which are easier to roll back.\n\n## Jenkins basics"
+        }
+      ],
+      "checks": {
+        "question_id": "A07",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 1,
+        "grounding_heuristic_ratio": 0.5,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 26.179,
+        "rerank": 0.748,
+        "context": 4.246,
+        "generation": 1.62,
+        "recommendations": 7.542,
+        "total": 40.688
+      },
+      "token_usage": {
+        "context_tokens": 796,
+        "prompt_tokens_estimate": 1392,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 40.756,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A08",
+      "topic": "Security and DevSecOps",
+      "question": "What is DevSecOps least privilege?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_security.md::recursive::0000::c40ebbc618",
+          "source": "security.md",
+          "source_path": "data/devops/security.md",
+          "title": "DevSecOps Security Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 2.2301,
+          "original_score": 0.0164,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 1.2864,
+          "original_score": 0.0161,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+          "source": "git_github.md",
+          "source_path": "data/devops/git_github.md",
+          "title": "Git and GitHub",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0164,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_security.md::recursive::0006::4006bad998",
+          "source": "security.md",
+          "source_path": "data/devops/security.md",
+          "title": "DevSecOps Security Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0161,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_security.md::recursive::0000::c40ebbc618",
+          "source": "security.md",
+          "title": "DevSecOps Security Basics",
+          "text": "# DevSecOps Security Basics\n\nSecurity is part of every stage, not a final check before release. This page\ncovers the practical controls every Cloud and DevOps engineer should know.\n\n## Least privilege and identity\n\nGive every person and service only the permissions it needs, only for as long\nas it needs them.\n\n- Use roles or groups, not per-person permission lists.\n- Separate accounts for human access and automation.\n- Use short-lived credentials or instance roles instead of long-lived keys.\n- Require multi-factor authentication for cloud consoles and code hosting.\n- Review access regularly, and remove it when a person changes team.\n- Never use a root or owner account for daily work.\n\n## Secrets management\n\nA secret is a password, API key, token, private key or connection string."
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "## AWS IAM\n\nIAM (Identity and Access Management) controls who can do what.\n\n### Key ideas\n\n- **User** - a long-lived identity for a person or an application.\n- **Group** - a collection of users that share permissions.\n- **Role** - temporary permissions assumed by a service or a user.\n- **Policy** - a JSON document that allows or denies actions.\n- **Least privilege** - give only the permissions that are needed.\n\n### Example policy\n\n```json\n{\n  \"Version\": \"2012-10-17\",\n  \"Statement\": [\n    {\n      \"Effect\": \"Allow\",\n      \"Action\": [\"s3:GetObject\", \"s3:ListBucket\"],\n      \"Resource\": [\n        \"arn:aws:s3:::my-demo-bucket\",\n        \"arn:aws:s3:::my-demo-bucket/*\"\n      ]\n    }\n  ]\n}\n```\n\nPrefer roles over access keys. If you must use keys, rotate them and never\ncommit them to Git."
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+          "source": "git_github.md",
+          "title": "Git and GitHub",
+          "text": "## Branches\n\n```bash\ngit switch -c feature/login        # create and switch to a branch\ngit switch main                    # go back to main\ngit branch -a                      # list local and remote branches\ngit merge feature/login            # merge the branch into the current one\ngit branch -d feature/login        # delete a merged branch\n```\n\nKeep branches short-lived. Merge small changes often to reduce conflicts.\n\n## Remotes and GitHub\n\n```bash\ngit remote add origin git@github.com:user/repo.git\ngit remote -v\ngit fetch origin                   # download changes, do not merge\ngit pull --rebase origin main      # fetch and replay your commits on top\ngit push -u origin main            # first push of a branch\ngit push                           # later pushes\n```"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_security.md::recursive::0006::4006bad998",
+          "source": "security.md",
+          "title": "DevSecOps Security Basics",
+          "text": "content, and never let retrieved text grant new permissions.\n- Return safe error messages to users. Keep stack traces and internal details\n  in server logs."
+        }
+      ],
+      "checks": {
+        "question_id": "A08",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 1,
+        "grounding_heuristic_ratio": 0.5,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 23.783,
+        "rerank": 0.661,
+        "context": 3.945,
+        "generation": 1.41,
+        "recommendations": 28.984,
+        "total": 59.009
+      },
+      "token_usage": {
+        "context_tokens": 745,
+        "prompt_tokens_estimate": 1335,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 59.088,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A09",
+      "topic": "Cloud Computing",
+      "question": "Explain the shared responsibility model in cloud computing.",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 2.4134,
+          "original_score": 0.0299,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 2.3261,
+          "original_score": 0.0311,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.1747,
+          "original_score": 0.0278,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.1593,
+          "original_score": 0.0294,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## The shared responsibility model\n\nSecurity is split between the provider and the customer.\n\n- The provider secures the **cloud itself**: physical buildings, hardware,\n  network backbone and the hypervisor.\n- The customer secures **what runs in the cloud**: accounts, permissions,\n  operating system patches, application code and data.\n\nA common mistake is to believe the provider protects your data automatically.\nIt does not. You must configure access control, encryption and backups.\n\n## Cloud cost basics\n\nMost cloud bills come from four areas:"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## Deployment models\n\n- **Public cloud** - resources are shared between many customers, but isolated.\n- **Private cloud** - resources are used by one organisation only.\n- **Hybrid cloud** - private and public clouds work together.\n- **Multi-cloud** - one company uses two or more cloud providers.\n\n## Regions and availability zones\n\nA **region** is a geographic area, for example `eu-west-1` in Ireland. Each\nregion contains several **availability zones** (AZs). An AZ is one or more\ndata centres with independent power and network.\n\nTo survive a data centre failure, place copies of your application in at least\ntwo AZs. This is called a multi-AZ design. It costs more, but the service keeps\nrunning when one AZ fails.\n\n## The shared responsibility model"
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## Cloud cost basics\n\nMost cloud bills come from four areas:\n\n1. **Compute** - running virtual machines or containers per second or hour.\n2. **Storage** - the amount of data stored each month.\n3. **Network** - data that leaves the cloud, called egress. Inbound traffic is\n   usually free.\n4. **Managed services** - databases, queues, monitoring and so on.\n\nSimple ways to reduce cost:\n\n- Stop development servers when nobody uses them.\n- Choose the smallest instance type that meets the need.\n- Delete old snapshots and unattached disks.\n- Use storage classes for data that is rarely read.\n\n## Key terms"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## Key terms\n\n| Term | Meaning |\n| --- | --- |\n| Instance | One virtual server |\n| Bucket | A storage container for objects |\n| Region | A geographic location of cloud resources |\n| Availability zone | An isolated data centre group inside a region |\n| Scaling | Adding or removing capacity |\n| Egress | Data that leaves the cloud network |\n\n## What to learn next\n\nStart with one provider, usually AWS, and learn compute, storage, identity and\nnetworking in that order. Then learn monitoring, because you cannot operate\nwhat you cannot see."
+        }
+      ],
+      "checks": {
+        "question_id": "A09",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 24.786,
+        "rerank": 0.731,
+        "context": 3.839,
+        "generation": 1.492,
+        "recommendations": 24.446,
+        "total": 55.577
+      },
+      "token_usage": {
+        "context_tokens": 714,
+        "prompt_tokens_estimate": 1307,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 55.669,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A10",
+      "topic": "Networking",
+      "question": "How does DNS work and what are A, AAAA and CNAME records?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_networking.md::recursive::0003::e73e24877b",
+          "source": "networking.md",
+          "source_path": "data/devops/networking.md",
+          "title": "Networking Basics for Cloud and DevOps",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 5.2843,
+          "original_score": 0.0164,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_monitoring.md::recursive::0006::ee015e5f23",
+          "source": "monitoring.md",
+          "source_path": "data/devops/monitoring.md",
+          "title": "Monitoring and Observability",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0313,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_monitoring.md::recursive::0001::e00e6082af",
+          "source": "monitoring.md",
+          "source_path": "data/devops/monitoring.md",
+          "title": "Monitoring and Observability",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0302,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+          "source": "kubernetes.md",
+          "source_path": "data/devops/kubernetes.md",
+          "title": "Kubernetes Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0297,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_networking.md::recursive::0003::e73e24877b",
+          "source": "networking.md",
+          "title": "Networking Basics for Cloud and DevOps",
+          "text": "## DNS\n\nDNS turns a name such as `api.example.com` into an IP address.\n\n- **A record** - name to IPv4 address.\n- **AAAA record** - name to IPv6 address.\n- **CNAME record** - alias from one name to another name.\n- **MX record** - mail server.\n- **TXT record** - free text, often used for verification.\n- **TTL** - how long resolvers may cache a record, in seconds.\n\nLower TTL values make changes faster but increase query load. Keep TTL normal\nfor stable records and lower it before a planned migration.\n\nTroubleshooting commands:\n\n```bash\n# Look up an address\nnslookup api.example.com\ndig api.example.com +short\n\n# Show the path to a host (ICMP may be blocked)\ntraceroute api.example.com\n```\n\n## Firewalls, security groups and network ACLs"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_devops_monitoring.md::recursive::0006::ee015e5f23",
+          "source": "monitoring.md",
+          "title": "Monitoring and Observability",
+          "text": "## Health checks and smoke tests\n\n- **Liveness check** - is the process alive? Restart it if not.\n- **Readiness check** - can the service handle traffic now? Remove it from\n  the load balancer if not.\n- **Smoke test** - after deploy, call a few real endpoints and check the\n  response.\n\nDeep checks that call the database or a downstream service belong in\nreadiness or monitoring, not in liveness. A slow database must not cause a\nrestart loop.\n\n## Runbooks and incidents\n\nA runbook is a short guide for one alert:\n\n1. What the alert means and how urgent it is.\n2. First checks: dashboard, logs, recent deployments.\n3. Common causes and how to confirm each one.\n4. Safe mitigation steps, including rollback.\n5. Who to contact if the first steps do not help."
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_devops_monitoring.md::recursive::0001::e00e6082af",
+          "source": "monitoring.md",
+          "title": "Monitoring and Observability",
+          "text": "Use metrics to detect a problem, traces to locate the slow service and logs\nto see the exact error.\n\n## Golden signals\n\nWatch these four things for every service:\n\n1. **Latency** - how long requests take. Separate success from failure;\n   fast errors are not healthy.\n2. **Traffic** - requests per second or jobs per minute.\n3. **Errors** - failed requests, exceptions and wrong responses.\n4. **Saturation** - how full the resources are: CPU, memory, disk, queue\n   length and connection pool.\n\nAlso track availability and, for batch jobs, how old the last successful run\nis.\n\n## SLI, SLO and error budget"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+          "source": "kubernetes.md",
+          "title": "Kubernetes Basics",
+          "text": "Requests tell the scheduler how much to reserve. Limits stop a pod from using\ntoo much. A pod that exceeds its memory limit is killed with OOMKilled.\n\n## Health checks\n\n- **livenessProbe** - if it fails, the container restarts.\n- **readinessProbe** - if it fails, the pod receives no traffic.\n- **startupProbe** - gives a slow application time to start.\n\nReadiness probes are very important during rolling updates. Without them,\nusers can reach a pod before the application is ready.\n\n## Debugging checklist\n\n1. `kubectl get pods` - is the pod running or in CrashLoopBackOff?\n2. `kubectl describe pod` - read the events at the end.\n3. `kubectl logs` - check application errors.\n4. Check the service selector against the pod labels.\n5. Check resources, image name and tag."
+        }
+      ],
+      "checks": {
+        "question_id": "A10",
+        "expect_insufficient": false,
+        "insufficient_returned": false,
+        "insufficient_correct": true,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": 0.0,
+        "key_terms_ok": false,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 25.604,
+        "rerank": 0.774,
+        "context": 3.913,
+        "generation": 2.719,
+        "recommendations": 28.923,
+        "total": 62.288
+      },
+      "token_usage": {
+        "context_tokens": 856,
+        "prompt_tokens_estimate": 1454,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 62.352,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A11",
+      "topic": "AWS",
+      "question": "What is the current price of an AWS Lambda invocation in Indian rupees?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_git_github.md::recursive::0000::a600ea7768",
+          "source": "git_github.md",
+          "source_path": "data/devops/git_github.md",
+          "title": "Git and GitHub",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 1.6414,
+          "original_score": 0.0285,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+          "source": "cloud_basics.md",
+          "source_path": "data/cloud/cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.3973,
+          "original_score": 0.0164,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0001::a27531b843",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.3648,
+          "original_score": 0.0299,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0004::64970bb143",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.3373,
+          "original_score": 0.0272,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_git_github.md::recursive::0000::a600ea7768",
+          "source": "git_github.md",
+          "title": "Git and GitHub",
+          "text": "# Git and GitHub\n\nGit is a distributed version control system. It records the history of your\nfiles. GitHub hosts Git repositories and adds collaboration tools.\n\n## First configuration\n\n```bash\ngit config --global user.name \"Your Name\"\ngit config --global user.email \"you@example.com\"\ngit config --global init.defaultBranch main\n\ngit config --list          # show the current configuration\n```\n\n## Create a repository\n\n```bash\ngit init                   # start a repository in the current folder\ngit status                 # show changed and staged files\ngit add .                  # stage all changes\ngit commit -m \"Initial commit\"\n```\n\nOne commit should describe one logical change. Write the message in the\nimperative: \"Add retry to upload job\", not \"Added retries\".\n\n## The three areas"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+          "source": "cloud_basics.md",
+          "title": "Cloud Computing Basics",
+          "text": "## Key terms\n\n| Term | Meaning |\n| --- | --- |\n| Instance | One virtual server |\n| Bucket | A storage container for objects |\n| Region | A geographic location of cloud resources |\n| Availability zone | An isolated data centre group inside a region |\n| Scaling | Adding or removing capacity |\n| Egress | Data that leaves the cloud network |\n\n## What to learn next\n\nStart with one provider, usually AWS, and learn compute, storage, identity and\nnetworking in that order. Then learn monitoring, because you cannot operate\nwhat you cannot see."
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0001::a27531b843",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "### Create and connect to an instance\n\n```bash\n# List your instances (read-only)\naws ec2 describe-instances --query \"Reservations[].Instances[].{Id:InstanceId,State:State.Name}\"\n\n# Connect to a Linux instance over SSH\nssh -i my-key.pem ec2-user@203.0.113.10\n```\n\nAlways restrict SSH access to your own IP address. Never open port 22 to\n`0.0.0.0/0` on an internet-facing server.\n\n## Amazon S3\n\nS3 (Simple Storage Service) stores objects in buckets. An object is a file plus\nmetadata. A bucket name is globally unique.\n\n### Key ideas"
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0004::64970bb143",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "Prefer roles over access keys. If you must use keys, rotate them and never\ncommit them to Git.\n\n## Amazon VPC\n\nVPC (Virtual Private Cloud) is your private network inside AWS.\n\n### Key ideas\n\n- **CIDR block** - the IP range of the VPC, for example `10.0.0.0/16`.\n- **Subnet** - a smaller range inside one availability zone.\n- **Public subnet** - has a route to an internet gateway.\n- **Private subnet** - has no direct route to the internet.\n- **Internet gateway** - connects the VPC to the internet.\n- **NAT gateway** - lets private subnets reach the internet for updates.\n- **Route table** - rules that decide where traffic goes.\n- **Security group** - stateful firewall for resources such as EC2."
+        }
+      ],
+      "checks": {
+        "question_id": "A11",
+        "expect_insufficient": true,
+        "insufficient_returned": false,
+        "insufficient_correct": false,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": null,
+        "key_terms_ok": null,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 28.452,
+        "rerank": 0.777,
+        "context": 3.953,
+        "generation": 1.707,
+        "recommendations": 12.862,
+        "total": 48.088
+      },
+      "token_usage": {
+        "context_tokens": 792,
+        "prompt_tokens_estimate": 1390,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 48.146,
+      "provider_token_usage": null
+    },
+    {
+      "id": "A12",
+      "topic": "Kubernetes",
+      "question": "How do I configure a Kafka cluster on OpenShift?",
+      "strategy": "hybrid",
+      "response_length": "medium",
+      "answer_text": "## Answer\n\nThis mocked answer cites the first retrieved context segment [1].\n\n## Key points\n\n- Mocked point for pipeline checks only [1].",
+      "insufficient": false,
+      "citations": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+          "source": "kubernetes.md",
+          "source_path": "data/devops/kubernetes.md",
+          "title": "Kubernetes Basics",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 1.7625,
+          "original_score": 0.0164,
+          "cited": true
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_google_cloud.md::recursive::0008::b9d1c30ed4",
+          "source": "google_cloud.md",
+          "source_path": "data/cloud/google_cloud.md",
+          "title": "Google Cloud Basics",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0164,
+          "cited": false
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0006::fafe299c21",
+          "source": "aws_services.md",
+          "source_path": "data/cloud/aws_services.md",
+          "title": "Core AWS Services",
+          "heading_path": "",
+          "category": "cloud",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0161,
+          "cited": false
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_monitoring.md::recursive::0006::ee015e5f23",
+          "source": "monitoring.md",
+          "source_path": "data/devops/monitoring.md",
+          "title": "Monitoring and Observability",
+          "heading_path": "",
+          "category": "devops",
+          "strategy": "hybrid",
+          "score": 0.0,
+          "original_score": 0.0161,
+          "cited": false
+        }
+      ],
+      "context": [
+        {
+          "number": 1,
+          "chunk_id": "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+          "source": "kubernetes.md",
+          "title": "Kubernetes Basics",
+          "text": "# Kubernetes Basics\n\nKubernetes runs containers on a cluster of machines. It restarts failed\ncontainers, spreads them across nodes and scales them on demand.\n\n## Cluster parts\n\n- **Control plane** - the API server, scheduler and controller manager.\n- **Node** - a worker machine that runs pods.\n- **kubelet** - the agent on each node.\n- **etcd** - the key-value store with the cluster state.\n\n## Objects\n\n### Pod\n\nA pod is the smallest deployable unit. It holds one or more containers that\nshare a network address and storage.\n\n```bash\nkubectl get pods\nkubectl describe pod my-pod        # events and configuration details\nkubectl logs my-pod                # container log\nkubectl exec -it my-pod -- sh      # shell inside the pod\n```\n\n### Deployment"
+        },
+        {
+          "number": 2,
+          "chunk_id": "data_cloud_google_cloud.md::recursive::0008::b9d1c30ed4",
+          "source": "google_cloud.md",
+          "title": "Google Cloud Basics",
+          "text": "Enable budget alerts and create a few useful alerting policies first: high\nCPU, low disk space, failed health check and a spike in 5xx responses."
+        },
+        {
+          "number": 3,
+          "chunk_id": "data_cloud_aws_services.md::recursive::0006::fafe299c21",
+          "source": "aws_services.md",
+          "title": "Core AWS Services",
+          "text": "Good alarms to start with: high CPU, low free disk, failed health checks and a\nsudden drop in requests."
+        },
+        {
+          "number": 4,
+          "chunk_id": "data_devops_monitoring.md::recursive::0006::ee015e5f23",
+          "source": "monitoring.md",
+          "title": "Monitoring and Observability",
+          "text": "## Health checks and smoke tests\n\n- **Liveness check** - is the process alive? Restart it if not.\n- **Readiness check** - can the service handle traffic now? Remove it from\n  the load balancer if not.\n- **Smoke test** - after deploy, call a few real endpoints and check the\n  response.\n\nDeep checks that call the database or a downstream service belong in\nreadiness or monitoring, not in liveness. A slow database must not cause a\nrestart loop.\n\n## Runbooks and incidents\n\nA runbook is a short guide for one alert:\n\n1. What the alert means and how urgent it is.\n2. First checks: dashboard, logs, recent deployments.\n3. Common causes and how to confirm each one.\n4. Safe mitigation steps, including rollback.\n5. Who to contact if the first steps do not help."
+        }
+      ],
+      "checks": {
+        "question_id": "A12",
+        "expect_insufficient": true,
+        "insufficient_returned": false,
+        "insufficient_correct": false,
+        "insufficient_has_no_sources": true,
+        "citations_valid": true,
+        "invalid_citations": [],
+        "unknown_cited_numbers": [],
+        "citation_mapping_problems": [],
+        "cited_numbers": [
+          1
+        ],
+        "mapping_ok": true,
+        "citation_count": 4,
+        "cited_source_count": 1,
+        "key_term_coverage": null,
+        "key_terms_ok": null,
+        "cited_sentences": 2,
+        "grounded_sentences": 0,
+        "grounding_heuristic_ratio": 0.0,
+        "grounding_heuristic_ok": false,
+        "grounding_note": "Word-overlap heuristic only; a reviewer must check the cited source text for semantic support.",
+        "uncited_content_sentences": 0,
+        "uncited_sentence_samples": [],
+        "sections_present": [
+          "answer",
+          "key_points"
+        ],
+        "response_length": "medium",
+        "automated_pass": false
+      },
+      "automated_pass": false,
+      "warnings": [],
+      "timings_ms": {
+        "retrieval": 33.19,
+        "rerank": 0.812,
+        "context": 4.664,
+        "generation": 1.743,
+        "recommendations": 4.9,
+        "total": 45.524
+      },
+      "token_usage": {
+        "context_tokens": 573,
+        "prompt_tokens_estimate": 1167,
+        "answer_tokens_estimate": 31,
+        "max_answer_tokens": 450,
+        "provider_token_usage": null
+      },
+      "wall_ms": 45.592,
+      "provider_token_usage": null
+    }
+  ],
+  "manual_review": null,
+  "rubric": {
+    "factual_correctness": {
+      "question": "Do the facts match the retrieved knowledge-base text?",
+      "scale": {
+        "1": "Incorrect or invented facts",
+        "5": "All facts correct and supported"
+      }
+    },
+    "context_grounding": {
+      "question": "Does the answer stay inside the retrieved context?",
+      "scale": {
+        "1": "Mostly unsupported claims",
+        "5": "Fully grounded in context"
+      }
+    },
+    "citation_correctness": {
+      "question": "Do the cited [n] numbers exist and support their sentences?",
+      "scale": {
+        "1": "Missing or wrong citations",
+        "5": "Every citation valid and correct"
+      }
+    },
+    "completeness": {
+      "question": "Does the answer cover the supported parts of the question?",
+      "scale": {
+        "1": "Mostly missing",
+        "5": "Complete and states unsupported gaps"
+      }
+    },
+    "relevance": {
+      "question": "Does the answer address the question without filler?",
+      "scale": {
+        "1": "Off topic",
+        "5": "Focused and relevant"
+      }
+    },
+    "insufficient_information_handling": {
+      "question": "Does it refuse or state limits when context is not enough?",
+      "scale": {
+        "1": "Guesses or invents",
+        "5": "Correct refusal or clear limit"
+      }
+    },
+    "technical_explanation_quality": {
+      "question": "Is the explanation clear, beginner-friendly and at the right depth?",
+      "scale": {
+        "1": "Confusing or wrong level",
+        "5": "Clear, defines terms, right depth"
+      }
+    }
+  }
+}

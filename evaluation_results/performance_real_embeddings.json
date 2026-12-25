@@ -1,0 +1,5269 @@
+{
+  "mode": "real-embeddings",
+  "embeddings": "real: Gemini embedding service (models/gemini-embedding-001)",
+  "generation": "mock: BenchmarkLLM returns a fixed answer with one citation",
+  "response_length": "detailed",
+  "top_k": 4,
+  "questions_file": "C:\\Users\\Mahammad arshad\\.config\\freebuff-desktop\\local-projects\\e53aa449-5b73-4d3f-83ec-846ee0841335\\src\\evaluation\\test_questions.json",
+  "generated_at": "2026-12-23T13:45:38+00:00",
+  "question_count": 38,
+  "warmup_runs": 1,
+  "strategies": [
+    {
+      "strategy": "bm25",
+      "runs": 38,
+      "wall_ms": {
+        "count": 38.0,
+        "mean_ms": 19.8135,
+        "median_ms": 14.766,
+        "p95_ms": 37.8448,
+        "min_ms": 12.5481,
+        "max_ms": 81.177
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 38.0,
+          "mean_ms": 2.4695,
+          "median_ms": 1.7635,
+          "p95_ms": 4.637,
+          "min_ms": 1.215,
+          "max_ms": 26.485
+        },
+        "rerank": {
+          "count": 38.0,
+          "mean_ms": 0.002,
+          "median_ms": 0.002,
+          "p95_ms": 0.002,
+          "min_ms": 0.001,
+          "max_ms": 0.004
+        },
+        "context": {
+          "count": 38.0,
+          "mean_ms": 4.1579,
+          "median_ms": 4.1525,
+          "p95_ms": 4.972,
+          "min_ms": 3.49,
+          "max_ms": 5.923
+        },
+        "generation": {
+          "count": 38.0,
+          "mean_ms": 1.476,
+          "median_ms": 1.4305,
+          "p95_ms": 1.796,
+          "min_ms": 1.084,
+          "max_ms": 2.557
+        },
+        "recommendations": {
+          "count": 38.0,
+          "mean_ms": 11.3566,
+          "median_ms": 6.7535,
+          "p95_ms": 30.193,
+          "min_ms": 5.361,
+          "max_ms": 49.006
+        },
+        "total": {
+          "count": 38.0,
+          "mean_ms": 19.7598,
+          "median_ms": 14.7075,
+          "p95_ms": 37.787,
+          "min_ms": 12.5,
+          "max_ms": 81.127
+        }
+      },
+      "mean_context_tokens": 779.34,
+      "mean_prompt_tokens_estimate": 1406.58,
+      "mean_answer_tokens_estimate": 16.0,
+      "provider_token_totals": null
+    },
+    {
+      "strategy": "semantic",
+      "runs": 38,
+      "wall_ms": {
+        "count": 38.0,
+        "mean_ms": 1486.1718,
+        "median_ms": 1478.8281,
+        "p95_ms": 1574.8016,
+        "min_ms": 1413.8879,
+        "max_ms": 1649.9174
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 38.0,
+          "mean_ms": 1470.8588,
+          "median_ms": 1464.3945,
+          "p95_ms": 1560.057,
+          "min_ms": 1397.768,
+          "max_ms": 1634.281
+        },
+        "rerank": {
+          "count": 38.0,
+          "mean_ms": 0.8898,
+          "median_ms": 0.7915,
+          "p95_ms": 1.953,
+          "min_ms": 0.602,
+          "max_ms": 2.541
+        },
+        "context": {
+          "count": 38.0,
+          "mean_ms": 4.665,
+          "median_ms": 4.552,
+          "p95_ms": 5.997,
+          "min_ms": 3.588,
+          "max_ms": 6.243
+        },
+        "generation": {
+          "count": 38.0,
+          "mean_ms": 1.7054,
+          "median_ms": 1.627,
+          "p95_ms": 2.959,
+          "min_ms": 1.349,
+          "max_ms": 3.013
+        },
+        "recommendations": {
+          "count": 38.0,
+          "mean_ms": 7.7024,
+          "median_ms": 6.816,
+          "p95_ms": 9.447,
+          "min_ms": 5.603,
+          "max_ms": 27.427
+        },
+        "total": {
+          "count": 38.0,
+          "mean_ms": 1486.111,
+          "median_ms": 1478.774,
+          "p95_ms": 1574.746,
+          "min_ms": 1413.827,
+          "max_ms": 1649.854
+        }
+      },
+      "mean_context_tokens": 798.66,
+      "mean_prompt_tokens_estimate": 1425.89,
+      "mean_answer_tokens_estimate": 16.0,
+      "provider_token_totals": null
+    },
+    {
+      "strategy": "topk",
+      "runs": 38,
+      "wall_ms": {
+        "count": 38.0,
+        "mean_ms": 25.641,
+        "median_ms": 24.3079,
+        "p95_ms": 35.3029,
+        "min_ms": 20.2949,
+        "max_ms": 46.0502
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 38.0,
+          "mean_ms": 10.4419,
+          "median_ms": 9.319,
+          "p95_ms": 15.757,
+          "min_ms": 8.03,
+          "max_ms": 19.732
+        },
+        "rerank": {
+          "count": 38.0,
+          "mean_ms": 1.4908,
+          "median_ms": 0.791,
+          "p95_ms": 2.095,
+          "min_ms": 0.558,
+          "max_ms": 23.383
+        },
+        "context": {
+          "count": 38.0,
+          "mean_ms": 4.6588,
+          "median_ms": 4.6195,
+          "p95_ms": 7.338,
+          "min_ms": 2.756,
+          "max_ms": 8.458
+        },
+        "generation": {
+          "count": 38.0,
+          "mean_ms": 1.5775,
+          "median_ms": 1.5175,
+          "p95_ms": 2.507,
+          "min_ms": 1.191,
+          "max_ms": 2.741
+        },
+        "recommendations": {
+          "count": 38.0,
+          "mean_ms": 7.0289,
+          "median_ms": 6.9465,
+          "p95_ms": 9.384,
+          "min_ms": 5.549,
+          "max_ms": 10.263
+        },
+        "total": {
+          "count": 38.0,
+          "mean_ms": 25.5764,
+          "median_ms": 24.235,
+          "p95_ms": 35.25,
+          "min_ms": 20.23,
+          "max_ms": 45.996
+        }
+      },
+      "mean_context_tokens": 798.66,
+      "mean_prompt_tokens_estimate": 1425.89,
+      "mean_answer_tokens_estimate": 16.0,
+      "provider_token_totals": null
+    },
+    {
+      "strategy": "metadata",
+      "runs": 38,
+      "wall_ms": {
+        "count": 38.0,
+        "mean_ms": 25.5068,
+        "median_ms": 23.0556,
+        "p95_ms": 42.8835,
+        "min_ms": 19.5542,
+        "max_ms": 48.8731
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 38.0,
+          "mean_ms": 10.8579,
+          "median_ms": 10.1895,
+          "p95_ms": 15.017,
+          "min_ms": 7.622,
+          "max_ms": 28.881
+        },
+        "rerank": {
+          "count": 38.0,
+          "mean_ms": 0.0023,
+          "median_ms": 0.002,
+          "p95_ms": 0.003,
+          "min_ms": 0.001,
+          "max_ms": 0.003
+        },
+        "context": {
+          "count": 38.0,
+          "mean_ms": 4.4007,
+          "median_ms": 4.1855,
+          "p95_ms": 6.116,
+          "min_ms": 3.28,
+          "max_ms": 6.361
+        },
+        "generation": {
+          "count": 38.0,
+          "mean_ms": 1.8836,
+          "median_ms": 1.5435,
+          "p95_ms": 4.609,
+          "min_ms": 1.128,
+          "max_ms": 5.908
+        },
+        "recommendations": {
+          "count": 38.0,
+          "mean_ms": 7.9569,
+          "median_ms": 6.7755,
+          "p95_ms": 22.793,
+          "min_ms": 5.03,
+          "max_ms": 27.151
+        },
+        "total": {
+          "count": 38.0,
+          "mean_ms": 25.4387,
+          "median_ms": 22.999,
+          "p95_ms": 42.814,
+          "min_ms": 19.495,
+          "max_ms": 48.806
+        }
+      },
+      "mean_context_tokens": 818.18,
+      "mean_prompt_tokens_estimate": 1445.42,
+      "mean_answer_tokens_estimate": 16.0,
+      "provider_token_totals": null
+    },
+    {
+      "strategy": "mmr",
+      "runs": 38,
+      "wall_ms": {
+        "count": 38.0,
+        "mean_ms": 48.6687,
+        "median_ms": 44.2529,
+        "p95_ms": 81.1233,
+        "min_ms": 36.1966,
+        "max_ms": 97.71
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 38.0,
+          "mean_ms": 34.0996,
+          "median_ms": 30.1355,
+          "p95_ms": 66.392,
+          "min_ms": 22.697,
+          "max_ms": 83.86
+        },
+        "rerank": {
+          "count": 38.0,
+          "mean_ms": 0.8467,
+          "median_ms": 0.7635,
+          "p95_ms": 1.674,
+          "min_ms": 0.5,
+          "max_ms": 2.659
+        },
+        "context": {
+          "count": 38.0,
+          "mean_ms": 4.3207,
+          "median_ms": 4.3005,
+          "p95_ms": 5.355,
+          "min_ms": 3.162,
+          "max_ms": 5.548
+        },
+        "generation": {
+          "count": 38.0,
+          "mean_ms": 1.5178,
+          "median_ms": 1.511,
+          "p95_ms": 1.907,
+          "min_ms": 1.148,
+          "max_ms": 1.915
+        },
+        "recommendations": {
+          "count": 38.0,
+          "mean_ms": 7.5153,
+          "median_ms": 6.783,
+          "p95_ms": 10.472,
+          "min_ms": 4.707,
+          "max_ms": 30.097
+        },
+        "total": {
+          "count": 38.0,
+          "mean_ms": 48.6082,
+          "median_ms": 44.1955,
+          "p95_ms": 81.059,
+          "min_ms": 36.147,
+          "max_ms": 97.648
+        }
+      },
+      "mean_context_tokens": 777.74,
+      "mean_prompt_tokens_estimate": 1404.97,
+      "mean_answer_tokens_estimate": 16.0,
+      "provider_token_totals": null
+    },
+    {
+      "strategy": "hybrid",
+      "runs": 38,
+      "wall_ms": {
+        "count": 38.0,
+        "mean_ms": 37.9536,
+        "median_ms": 36.3592,
+        "p95_ms": 59.2391,
+        "min_ms": 32.3536,
+        "max_ms": 62.2257
+      },
+      "stages_ms": {
+        "retrieval": {
+          "count": 38.0,
+          "mean_ms": 24.0494,
+          "median_ms": 22.6325,
+          "p95_ms": 44.314,
+          "min_ms": 20.199,
+          "max_ms": 48.553
+        },
+        "rerank": {
+          "count": 38.0,
+          "mean_ms": 0.8551,
+          "median_ms": 0.746,
+          "p95_ms": 2.06,
+          "min_ms": 0.612,
+          "max_ms": 2.212
+        },
+        "context": {
+          "count": 38.0,
+          "mean_ms": 4.3744,
+          "median_ms": 4.2935,
+          "p95_ms": 5.32,
+          "min_ms": 3.152,
+          "max_ms": 6.66
+        },
+        "generation": {
+          "count": 38.0,
+          "mean_ms": 1.5964,
+          "median_ms": 1.5185,
+          "p95_ms": 2.105,
+          "min_ms": 1.246,
+          "max_ms": 3.619
+        },
+        "recommendations": {
+          "count": 38.0,
+          "mean_ms": 6.6957,
+          "median_ms": 6.6115,
+          "p95_ms": 7.99,
+          "min_ms": 4.99,
+          "max_ms": 8.578
+        },
+        "total": {
+          "count": 38.0,
+          "mean_ms": 37.8702,
+          "median_ms": 36.3005,
+          "p95_ms": 59.166,
+          "min_ms": 32.275,
+          "max_ms": 62.154
+        }
+      },
+      "mean_context_tokens": 793.97,
+      "mean_prompt_tokens_estimate": 1421.21,
+      "mean_answer_tokens_estimate": 16.0,
+      "provider_token_totals": null
+    }
+  ],
+  "runs": [
+    {
+      "question_id": "Q01",
+      "strategy": "bm25",
+      "wall_ms": 81.17700001457706,
+      "timings_ms": {
+        "retrieval": 26.485,
+        "rerank": 0.004,
+        "context": 3.668,
+        "generation": 1.57,
+        "recommendations": 49.006,
+        "total": 81.127
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 686,
+      "prompt_tokens_estimate": 1318,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "semantic",
+      "wall_ms": 1473.996700020507,
+      "timings_ms": {
+        "retrieval": 1459.63,
+        "rerank": 0.924,
+        "context": 4.597,
+        "generation": 1.628,
+        "recommendations": 6.788,
+        "total": 1473.934
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "topk",
+      "wall_ms": 33.77709997585043,
+      "timings_ms": {
+        "retrieval": 19.732,
+        "rerank": 0.794,
+        "context": 4.052,
+        "generation": 1.572,
+        "recommendations": 7.203,
+        "total": 33.715
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "metadata",
+      "wall_ms": 48.873100022319704,
+      "timings_ms": {
+        "retrieval": 14.637,
+        "rerank": 0.003,
+        "context": 4.609,
+        "generation": 1.681,
+        "recommendations": 27.151,
+        "total": 48.806
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1564,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "mmr",
+      "wall_ms": 97.71000000182539,
+      "timings_ms": {
+        "retrieval": 83.86,
+        "rerank": 0.953,
+        "context": 4.41,
+        "generation": 1.61,
+        "recommendations": 6.448,
+        "total": 97.648
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 696,
+      "prompt_tokens_estimate": 1328,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "hybrid",
+      "wall_ms": 62.22570000682026,
+      "timings_ms": {
+        "retrieval": 48.553,
+        "rerank": 0.859,
+        "context": 3.916,
+        "generation": 1.872,
+        "recommendations": 6.539,
+        "total": 62.154
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "bm25",
+      "wall_ms": 37.84480004105717,
+      "timings_ms": {
+        "retrieval": 1.705,
+        "rerank": 0.002,
+        "context": 4.314,
+        "generation": 1.361,
+        "recommendations": 30.132,
+        "total": 37.787
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 774,
+      "prompt_tokens_estimate": 1399,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "semantic",
+      "wall_ms": 1516.959999979008,
+      "timings_ms": {
+        "retrieval": 1504.344,
+        "rerank": 0.822,
+        "context": 3.975,
+        "generation": 1.441,
+        "recommendations": 6.057,
+        "total": 1516.906
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "topk",
+      "wall_ms": 28.35029998095706,
+      "timings_ms": {
+        "retrieval": 15.728,
+        "rerank": 0.752,
+        "context": 4.14,
+        "generation": 1.354,
+        "recommendations": 6.058,
+        "total": 28.292
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "metadata",
+      "wall_ms": 22.3827000008896,
+      "timings_ms": {
+        "retrieval": 8.537,
+        "rerank": 0.002,
+        "context": 4.717,
+        "generation": 1.564,
+        "recommendations": 7.238,
+        "total": 22.328
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1557,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "mmr",
+      "wall_ms": 60.11349998880178,
+      "timings_ms": {
+        "retrieval": 48.317,
+        "rerank": 0.667,
+        "context": 3.162,
+        "generation": 1.36,
+        "recommendations": 6.274,
+        "total": 60.046
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "hybrid",
+      "wall_ms": 36.65690001798794,
+      "timings_ms": {
+        "retrieval": 23.136,
+        "rerank": 0.989,
+        "context": 4.256,
+        "generation": 1.595,
+        "recommendations": 6.313,
+        "total": 36.591
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 756,
+      "prompt_tokens_estimate": 1381,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "bm25",
+      "wall_ms": 14.893800020217896,
+      "timings_ms": {
+        "retrieval": 1.806,
+        "rerank": 0.002,
+        "context": 3.746,
+        "generation": 1.714,
+        "recommendations": 7.334,
+        "total": 14.843
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 719,
+      "prompt_tokens_estimate": 1345,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "semantic",
+      "wall_ms": 1475.9059000061825,
+      "timings_ms": {
+        "retrieval": 1441.872,
+        "rerank": 0.629,
+        "context": 4.084,
+        "generation": 1.594,
+        "recommendations": 27.427,
+        "total": 1475.847
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 749,
+      "prompt_tokens_estimate": 1375,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "topk",
+      "wall_ms": 24.48930003447458,
+      "timings_ms": {
+        "retrieval": 9.895,
+        "rerank": 0.711,
+        "context": 4.771,
+        "generation": 1.48,
+        "recommendations": 7.292,
+        "total": 24.42
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 749,
+      "prompt_tokens_estimate": 1375,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "metadata",
+      "wall_ms": 20.7069999887608,
+      "timings_ms": {
+        "retrieval": 8.117,
+        "rerank": 0.003,
+        "context": 3.792,
+        "generation": 1.46,
+        "recommendations": 7.058,
+        "total": 20.665
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1558,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "mmr",
+      "wall_ms": 56.22999998740852,
+      "timings_ms": {
+        "retrieval": 42.478,
+        "rerank": 0.698,
+        "context": 4.025,
+        "generation": 1.439,
+        "recommendations": 7.343,
+        "total": 56.17
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 744,
+      "prompt_tokens_estimate": 1370,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "hybrid",
+      "wall_ms": 36.08160000294447,
+      "timings_ms": {
+        "retrieval": 22.578,
+        "rerank": 0.674,
+        "context": 3.847,
+        "generation": 1.38,
+        "recommendations": 7.284,
+        "total": 36.021
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 749,
+      "prompt_tokens_estimate": 1375,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "bm25",
+      "wall_ms": 13.751599995885044,
+      "timings_ms": {
+        "retrieval": 1.457,
+        "rerank": 0.002,
+        "context": 4.254,
+        "generation": 1.438,
+        "recommendations": 6.273,
+        "total": 13.708
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 876,
+      "prompt_tokens_estimate": 1504,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "semantic",
+      "wall_ms": 1436.8820000090636,
+      "timings_ms": {
+        "retrieval": 1423.286,
+        "rerank": 0.795,
+        "context": 4.118,
+        "generation": 1.772,
+        "recommendations": 6.597,
+        "total": 1436.833
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 857,
+      "prompt_tokens_estimate": 1485,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "topk",
+      "wall_ms": 22.39310002187267,
+      "timings_ms": {
+        "retrieval": 8.929,
+        "rerank": 0.941,
+        "context": 4.61,
+        "generation": 1.539,
+        "recommendations": 6.009,
+        "total": 22.314
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 857,
+      "prompt_tokens_estimate": 1485,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "metadata",
+      "wall_ms": 21.520700014661998,
+      "timings_ms": {
+        "retrieval": 8.185,
+        "rerank": 0.002,
+        "context": 4.955,
+        "generation": 1.548,
+        "recommendations": 6.492,
+        "total": 21.467
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1560,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "mmr",
+      "wall_ms": 41.58710001502186,
+      "timings_ms": {
+        "retrieval": 31.401,
+        "rerank": 0.775,
+        "context": 3.231,
+        "generation": 1.148,
+        "recommendations": 4.707,
+        "total": 41.544
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 857,
+      "prompt_tokens_estimate": 1485,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "hybrid",
+      "wall_ms": 35.44000000692904,
+      "timings_ms": {
+        "retrieval": 21.754,
+        "rerank": 0.752,
+        "context": 4.85,
+        "generation": 1.527,
+        "recommendations": 6.301,
+        "total": 35.383
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 876,
+      "prompt_tokens_estimate": 1504,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "bm25",
+      "wall_ms": 20.608299993909895,
+      "timings_ms": {
+        "retrieval": 1.91,
+        "rerank": 0.002,
+        "context": 4.821,
+        "generation": 1.409,
+        "recommendations": 12.003,
+        "total": 20.553
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 898,
+      "prompt_tokens_estimate": 1532,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "semantic",
+      "wall_ms": 1550.574399996549,
+      "timings_ms": {
+        "retrieval": 1536.111,
+        "rerank": 1.293,
+        "context": 4.179,
+        "generation": 1.696,
+        "recommendations": 6.878,
+        "total": 1550.509
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 966,
+      "prompt_tokens_estimate": 1600,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "topk",
+      "wall_ms": 25.602999958209693,
+      "timings_ms": {
+        "retrieval": 11.668,
+        "rerank": 0.859,
+        "context": 3.914,
+        "generation": 1.785,
+        "recommendations": 6.923,
+        "total": 25.531
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 966,
+      "prompt_tokens_estimate": 1600,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "metadata",
+      "wall_ms": 26.833100011572242,
+      "timings_ms": {
+        "retrieval": 11.13,
+        "rerank": 0.003,
+        "context": 5.023,
+        "generation": 1.984,
+        "recommendations": 8.204,
+        "total": 26.702
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1566,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "mmr",
+      "wall_ms": 62.43840005481616,
+      "timings_ms": {
+        "retrieval": 48.082,
+        "rerank": 0.785,
+        "context": 4.9,
+        "generation": 1.915,
+        "recommendations": 5.863,
+        "total": 62.371
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1566,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "hybrid",
+      "wall_ms": 39.912500011269,
+      "timings_ms": {
+        "retrieval": 22.604,
+        "rerank": 2.212,
+        "context": 6.66,
+        "generation": 1.911,
+        "recommendations": 6.137,
+        "total": 39.838
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 966,
+      "prompt_tokens_estimate": 1600,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "bm25",
+      "wall_ms": 14.723400003276765,
+      "timings_ms": {
+        "retrieval": 1.581,
+        "rerank": 0.002,
+        "context": 4.001,
+        "generation": 2.557,
+        "recommendations": 6.196,
+        "total": 14.647
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1393,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "semantic",
+      "wall_ms": 1649.9173999764025,
+      "timings_ms": {
+        "retrieval": 1634.281,
+        "rerank": 0.837,
+        "context": 4.555,
+        "generation": 1.63,
+        "recommendations": 8.152,
+        "total": 1649.854
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 914,
+      "prompt_tokens_estimate": 1548,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "topk",
+      "wall_ms": 24.082199961412698,
+      "timings_ms": {
+        "retrieval": 8.635,
+        "rerank": 0.807,
+        "context": 4.456,
+        "generation": 2.507,
+        "recommendations": 7.247,
+        "total": 24.026
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 914,
+      "prompt_tokens_estimate": 1548,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "metadata",
+      "wall_ms": 19.55420000012964,
+      "timings_ms": {
+        "retrieval": 7.622,
+        "rerank": 0.002,
+        "context": 3.7,
+        "generation": 1.587,
+        "recommendations": 6.216,
+        "total": 19.495
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1566,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "mmr",
+      "wall_ms": 42.54569998010993,
+      "timings_ms": {
+        "retrieval": 25.842,
+        "rerank": 0.796,
+        "context": 5.355,
+        "generation": 1.638,
+        "recommendations": 8.51,
+        "total": 42.485
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 905,
+      "prompt_tokens_estimate": 1539,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "hybrid",
+      "wall_ms": 44.15059997700155,
+      "timings_ms": {
+        "retrieval": 27.876,
+        "rerank": 2.06,
+        "context": 4.422,
+        "generation": 2.037,
+        "recommendations": 7.337,
+        "total": 44.086
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 829,
+      "prompt_tokens_estimate": 1463,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "bm25",
+      "wall_ms": 17.64750003349036,
+      "timings_ms": {
+        "retrieval": 4.637,
+        "rerank": 0.002,
+        "context": 4.476,
+        "generation": 1.553,
+        "recommendations": 6.61,
+        "total": 17.601
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 864,
+      "prompt_tokens_estimate": 1494,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "semantic",
+      "wall_ms": 1438.5642999550328,
+      "timings_ms": {
+        "retrieval": 1422.324,
+        "rerank": 0.86,
+        "context": 4.42,
+        "generation": 1.688,
+        "recommendations": 8.525,
+        "total": 1438.499
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 879,
+      "prompt_tokens_estimate": 1509,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "topk",
+      "wall_ms": 24.24780000001192,
+      "timings_ms": {
+        "retrieval": 8.856,
+        "rerank": 1.052,
+        "context": 4.814,
+        "generation": 1.666,
+        "recommendations": 7.501,
+        "total": 24.192
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 879,
+      "prompt_tokens_estimate": 1509,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "metadata",
+      "wall_ms": 25.362399988807738,
+      "timings_ms": {
+        "retrieval": 9.981,
+        "rerank": 0.002,
+        "context": 5.98,
+        "generation": 1.992,
+        "recommendations": 7.043,
+        "total": 25.295
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1562,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "mmr",
+      "wall_ms": 57.438400050159544,
+      "timings_ms": {
+        "retrieval": 43.211,
+        "rerank": 0.843,
+        "context": 4.424,
+        "generation": 1.63,
+        "recommendations": 6.844,
+        "total": 57.381
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 844,
+      "prompt_tokens_estimate": 1474,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "hybrid",
+      "wall_ms": 35.3136999765411,
+      "timings_ms": {
+        "retrieval": 20.976,
+        "rerank": 0.887,
+        "context": 4.475,
+        "generation": 1.869,
+        "recommendations": 6.782,
+        "total": 35.248
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 864,
+      "prompt_tokens_estimate": 1494,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "bm25",
+      "wall_ms": 35.42989998823032,
+      "timings_ms": {
+        "retrieval": 2.022,
+        "rerank": 0.002,
+        "context": 4.148,
+        "generation": 1.467,
+        "recommendations": 27.457,
+        "total": 35.377
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 842,
+      "prompt_tokens_estimate": 1468,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "semantic",
+      "wall_ms": 1534.3103000195697,
+      "timings_ms": {
+        "retrieval": 1518.43,
+        "rerank": 0.602,
+        "context": 5.086,
+        "generation": 1.697,
+        "recommendations": 8.225,
+        "total": 1534.256
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 836,
+      "prompt_tokens_estimate": 1462,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "topk",
+      "wall_ms": 24.455799954012036,
+      "timings_ms": {
+        "retrieval": 9.044,
+        "rerank": 0.814,
+        "context": 4.264,
+        "generation": 1.504,
+        "recommendations": 8.45,
+        "total": 24.401
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 836,
+      "prompt_tokens_estimate": 1462,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "metadata",
+      "wall_ms": 21.35119994636625,
+      "timings_ms": {
+        "retrieval": 7.972,
+        "rerank": 0.002,
+        "context": 4.309,
+        "generation": 1.492,
+        "recommendations": 7.238,
+        "total": 21.304
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1558,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "mmr",
+      "wall_ms": 45.33689998788759,
+      "timings_ms": {
+        "retrieval": 30.731,
+        "rerank": 0.767,
+        "context": 4.168,
+        "generation": 1.2,
+        "recommendations": 8.157,
+        "total": 45.282
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 781,
+      "prompt_tokens_estimate": 1407,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "hybrid",
+      "wall_ms": 59.23910002456978,
+      "timings_ms": {
+        "retrieval": 44.314,
+        "rerank": 0.784,
+        "context": 4.385,
+        "generation": 1.547,
+        "recommendations": 7.878,
+        "total": 59.166
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 836,
+      "prompt_tokens_estimate": 1462,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "bm25",
+      "wall_ms": 15.037100005429238,
+      "timings_ms": {
+        "retrieval": 1.753,
+        "rerank": 0.002,
+        "context": 4.308,
+        "generation": 1.577,
+        "recommendations": 7.025,
+        "total": 14.981
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 746,
+      "prompt_tokens_estimate": 1373,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "semantic",
+      "wall_ms": 1428.805999981705,
+      "timings_ms": {
+        "retrieval": 1412.627,
+        "rerank": 0.816,
+        "context": 5.576,
+        "generation": 1.869,
+        "recommendations": 7.583,
+        "total": 1428.754
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 818,
+      "prompt_tokens_estimate": 1445,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "topk",
+      "wall_ms": 24.768300005234778,
+      "timings_ms": {
+        "retrieval": 10.406,
+        "rerank": 0.732,
+        "context": 4.396,
+        "generation": 1.496,
+        "recommendations": 7.376,
+        "total": 24.669
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 818,
+      "prompt_tokens_estimate": 1445,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "metadata",
+      "wall_ms": 21.738499985076487,
+      "timings_ms": {
+        "retrieval": 7.733,
+        "rerank": 0.002,
+        "context": 4.327,
+        "generation": 1.722,
+        "recommendations": 7.481,
+        "total": 21.678
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1559,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "mmr",
+      "wall_ms": 41.946500015910715,
+      "timings_ms": {
+        "retrieval": 27.275,
+        "rerank": 0.798,
+        "context": 4.414,
+        "generation": 1.567,
+        "recommendations": 7.553,
+        "total": 41.892
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 793,
+      "prompt_tokens_estimate": 1420,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "hybrid",
+      "wall_ms": 42.26539999945089,
+      "timings_ms": {
+        "retrieval": 26.107,
+        "rerank": 0.804,
+        "context": 4.941,
+        "generation": 1.48,
+        "recommendations": 8.578,
+        "total": 42.195
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 810,
+      "prompt_tokens_estimate": 1437,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "bm25",
+      "wall_ms": 14.892000006511807,
+      "timings_ms": {
+        "retrieval": 1.785,
+        "rerank": 0.002,
+        "context": 4.157,
+        "generation": 1.495,
+        "recommendations": 7.116,
+        "total": 14.842
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 831,
+      "prompt_tokens_estimate": 1458,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "semantic",
+      "wall_ms": 1534.5935000223108,
+      "timings_ms": {
+        "retrieval": 1519.597,
+        "rerank": 0.621,
+        "context": 3.639,
+        "generation": 1.923,
+        "recommendations": 8.516,
+        "total": 1534.535
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 812,
+      "prompt_tokens_estimate": 1439,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "topk",
+      "wall_ms": 30.903800041414797,
+      "timings_ms": {
+        "retrieval": 11.891,
+        "rerank": 1.354,
+        "context": 5.44,
+        "generation": 1.508,
+        "recommendations": 10.263,
+        "total": 30.828
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 812,
+      "prompt_tokens_estimate": 1439,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "metadata",
+      "wall_ms": 26.4096999890171,
+      "timings_ms": {
+        "retrieval": 10.636,
+        "rerank": 0.003,
+        "context": 4.749,
+        "generation": 1.6,
+        "recommendations": 9.026,
+        "total": 26.336
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1559,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "mmr",
+      "wall_ms": 38.05370000191033,
+      "timings_ms": {
+        "retrieval": 23.326,
+        "rerank": 0.79,
+        "context": 4.128,
+        "generation": 1.578,
+        "recommendations": 7.816,
+        "total": 37.992
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 775,
+      "prompt_tokens_estimate": 1402,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "hybrid",
+      "wall_ms": 36.793299950659275,
+      "timings_ms": {
+        "retrieval": 22.048,
+        "rerank": 0.736,
+        "context": 4.385,
+        "generation": 1.486,
+        "recommendations": 7.787,
+        "total": 36.727
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 838,
+      "prompt_tokens_estimate": 1465,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "bm25",
+      "wall_ms": 15.37020003888756,
+      "timings_ms": {
+        "retrieval": 1.674,
+        "rerank": 0.002,
+        "context": 4.405,
+        "generation": 1.559,
+        "recommendations": 7.362,
+        "total": 15.309
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 840,
+      "prompt_tokens_estimate": 1468,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "semantic",
+      "wall_ms": 1495.1765000005253,
+      "timings_ms": {
+        "retrieval": 1477.705,
+        "rerank": 2.541,
+        "context": 4.662,
+        "generation": 1.612,
+        "recommendations": 8.182,
+        "total": 1495.117
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 831,
+      "prompt_tokens_estimate": 1459,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "topk",
+      "wall_ms": 22.88629999384284,
+      "timings_ms": {
+        "retrieval": 8.285,
+        "rerank": 0.683,
+        "context": 4.232,
+        "generation": 2.095,
+        "recommendations": 7.217,
+        "total": 22.832
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 831,
+      "prompt_tokens_estimate": 1459,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "metadata",
+      "wall_ms": 22.021699987817556,
+      "timings_ms": {
+        "retrieval": 8.122,
+        "rerank": 0.001,
+        "context": 4.41,
+        "generation": 1.923,
+        "recommendations": 7.186,
+        "total": 21.969
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1560,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "mmr",
+      "wall_ms": 45.32689996995032,
+      "timings_ms": {
+        "retrieval": 28.98,
+        "rerank": 0.76,
+        "context": 3.979,
+        "generation": 1.457,
+        "recommendations": 9.799,
+        "total": 45.27
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 774,
+      "prompt_tokens_estimate": 1402,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "hybrid",
+      "wall_ms": 35.393400001339614,
+      "timings_ms": {
+        "retrieval": 20.372,
+        "rerank": 0.766,
+        "context": 5.201,
+        "generation": 1.517,
+        "recommendations": 7.183,
+        "total": 35.336
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 827,
+      "prompt_tokens_estimate": 1455,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "bm25",
+      "wall_ms": 14.648500015027821,
+      "timings_ms": {
+        "retrieval": 1.715,
+        "rerank": 0.002,
+        "context": 4.475,
+        "generation": 1.388,
+        "recommendations": 6.728,
+        "total": 14.608
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 753,
+      "prompt_tokens_estimate": 1383,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "semantic",
+      "wall_ms": 1494.1460999543779,
+      "timings_ms": {
+        "retrieval": 1477.451,
+        "rerank": 0.788,
+        "context": 4.438,
+        "generation": 1.692,
+        "recommendations": 9.447,
+        "total": 1494.095
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 822,
+      "prompt_tokens_estimate": 1452,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "topk",
+      "wall_ms": 26.76069998415187,
+      "timings_ms": {
+        "retrieval": 10.024,
+        "rerank": 0.793,
+        "context": 6.29,
+        "generation": 1.711,
+        "recommendations": 7.582,
+        "total": 26.704
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 822,
+      "prompt_tokens_estimate": 1452,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "metadata",
+      "wall_ms": 38.57520001474768,
+      "timings_ms": {
+        "retrieval": 11.908,
+        "rerank": 0.003,
+        "context": 6.361,
+        "generation": 5.908,
+        "recommendations": 13.728,
+        "total": 38.335
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1562,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "mmr",
+      "wall_ms": 41.908100014552474,
+      "timings_ms": {
+        "retrieval": 27.705,
+        "rerank": 0.718,
+        "context": 4.433,
+        "generation": 1.636,
+        "recommendations": 7.067,
+        "total": 41.842
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 822,
+      "prompt_tokens_estimate": 1452,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "hybrid",
+      "wall_ms": 37.556600000243634,
+      "timings_ms": {
+        "retrieval": 23.09,
+        "rerank": 0.756,
+        "context": 5.32,
+        "generation": 1.383,
+        "recommendations": 6.614,
+        "total": 37.504
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 753,
+      "prompt_tokens_estimate": 1383,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "bm25",
+      "wall_ms": 14.982400054577738,
+      "timings_ms": {
+        "retrieval": 1.932,
+        "rerank": 0.002,
+        "context": 4.289,
+        "generation": 1.796,
+        "recommendations": 6.683,
+        "total": 14.928
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 853,
+      "prompt_tokens_estimate": 1480,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "semantic",
+      "wall_ms": 1479.2160000069998,
+      "timings_ms": {
+        "retrieval": 1464.143,
+        "rerank": 0.677,
+        "context": 4.688,
+        "generation": 2.692,
+        "recommendations": 6.7,
+        "total": 1479.162
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 823,
+      "prompt_tokens_estimate": 1450,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "topk",
+      "wall_ms": 35.302900010719895,
+      "timings_ms": {
+        "retrieval": 15.757,
+        "rerank": 2.095,
+        "context": 8.458,
+        "generation": 1.701,
+        "recommendations": 6.97,
+        "total": 35.25
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 823,
+      "prompt_tokens_estimate": 1450,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "metadata",
+      "wall_ms": 20.734200021252036,
+      "timings_ms": {
+        "retrieval": 8.792,
+        "rerank": 0.003,
+        "context": 4.175,
+        "generation": 1.451,
+        "recommendations": 6.0,
+        "total": 20.68
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 932,
+      "prompt_tokens_estimate": 1559,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "mmr",
+      "wall_ms": 36.19660000549629,
+      "timings_ms": {
+        "retrieval": 22.697,
+        "rerank": 0.721,
+        "context": 3.976,
+        "generation": 1.423,
+        "recommendations": 7.118,
+        "total": 36.147
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 834,
+      "prompt_tokens_estimate": 1461,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "hybrid",
+      "wall_ms": 34.59950000979006,
+      "timings_ms": {
+        "retrieval": 20.282,
+        "rerank": 0.643,
+        "context": 4.208,
+        "generation": 1.618,
+        "recommendations": 7.079,
+        "total": 34.52
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 853,
+      "prompt_tokens_estimate": 1480,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "bm25",
+      "wall_ms": 37.60660003172234,
+      "timings_ms": {
+        "retrieval": 1.526,
+        "rerank": 0.002,
+        "context": 4.055,
+        "generation": 1.478,
+        "recommendations": 30.193,
+        "total": 37.549
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 763,
+      "prompt_tokens_estimate": 1392,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "semantic",
+      "wall_ms": 1574.8015999561176,
+      "timings_ms": {
+        "retrieval": 1560.057,
+        "rerank": 1.079,
+        "context": 5.468,
+        "generation": 1.693,
+        "recommendations": 6.134,
+        "total": 1574.746
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 875,
+      "prompt_tokens_estimate": 1504,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "topk",
+      "wall_ms": 23.323700006585568,
+      "timings_ms": {
+        "retrieval": 9.228,
+        "rerank": 0.781,
+        "context": 4.611,
+        "generation": 1.469,
+        "recommendations": 6.864,
+        "total": 23.27
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 875,
+      "prompt_tokens_estimate": 1504,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "metadata",
+      "wall_ms": 24.887099978514016,
+      "timings_ms": {
+        "retrieval": 10.194,
+        "rerank": 0.002,
+        "context": 6.116,
+        "generation": 1.723,
+        "recommendations": 6.477,
+        "total": 24.834
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "mmr",
+      "wall_ms": 81.1233000131324,
+      "timings_ms": {
+        "retrieval": 66.392,
+        "rerank": 0.736,
+        "context": 5.192,
+        "generation": 1.607,
+        "recommendations": 6.814,
+        "total": 81.059
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 826,
+      "prompt_tokens_estimate": 1455,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "hybrid",
+      "wall_ms": 36.413899972103536,
+      "timings_ms": {
+        "retrieval": 22.06,
+        "rerank": 1.056,
+        "context": 5.062,
+        "generation": 1.603,
+        "recommendations": 6.248,
+        "total": 36.358
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 862,
+      "prompt_tokens_estimate": 1491,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "bm25",
+      "wall_ms": 15.957999974489212,
+      "timings_ms": {
+        "retrieval": 2.076,
+        "rerank": 0.002,
+        "context": 5.923,
+        "generation": 1.381,
+        "recommendations": 6.254,
+        "total": 15.907
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 805,
+      "prompt_tokens_estimate": 1432,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "semantic",
+      "wall_ms": 1459.828099992592,
+      "timings_ms": {
+        "retrieval": 1445.461,
+        "rerank": 0.764,
+        "context": 5.68,
+        "generation": 1.374,
+        "recommendations": 6.22,
+        "total": 1459.767
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 875,
+      "prompt_tokens_estimate": 1502,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "topk",
+      "wall_ms": 22.244399995543063,
+      "timings_ms": {
+        "retrieval": 8.285,
+        "rerank": 0.694,
+        "context": 5.397,
+        "generation": 1.547,
+        "recommendations": 5.977,
+        "total": 22.191
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 875,
+      "prompt_tokens_estimate": 1502,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "metadata",
+      "wall_ms": 23.30389997223392,
+      "timings_ms": {
+        "retrieval": 9.927,
+        "rerank": 0.002,
+        "context": 4.309,
+        "generation": 1.474,
+        "recommendations": 7.257,
+        "total": 23.248
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1386,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "mmr",
+      "wall_ms": 52.69380001118407,
+      "timings_ms": {
+        "retrieval": 37.833,
+        "rerank": 0.828,
+        "context": 5.26,
+        "generation": 1.573,
+        "recommendations": 6.865,
+        "total": 52.633
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 919,
+      "prompt_tokens_estimate": 1546,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "hybrid",
+      "wall_ms": 38.604000001214445,
+      "timings_ms": {
+        "retrieval": 22.449,
+        "rerank": 0.74,
+        "context": 4.715,
+        "generation": 3.619,
+        "recommendations": 6.727,
+        "total": 38.542
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 896,
+      "prompt_tokens_estimate": 1523,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "bm25",
+      "wall_ms": 36.13629995379597,
+      "timings_ms": {
+        "retrieval": 1.735,
+        "rerank": 0.002,
+        "context": 4.293,
+        "generation": 1.529,
+        "recommendations": 28.267,
+        "total": 36.08
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 874,
+      "prompt_tokens_estimate": 1501,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "semantic",
+      "wall_ms": 1461.787700012792,
+      "timings_ms": {
+        "retrieval": 1446.224,
+        "rerank": 0.756,
+        "context": 4.604,
+        "generation": 3.013,
+        "recommendations": 6.844,
+        "total": 1461.714
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 856,
+      "prompt_tokens_estimate": 1483,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "topk",
+      "wall_ms": 28.266899986192584,
+      "timings_ms": {
+        "retrieval": 10.635,
+        "rerank": 0.719,
+        "context": 5.197,
+        "generation": 1.664,
+        "recommendations": 9.384,
+        "total": 28.205
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 856,
+      "prompt_tokens_estimate": 1483,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "metadata",
+      "wall_ms": 41.29190003732219,
+      "timings_ms": {
+        "retrieval": 10.604,
+        "rerank": 0.002,
+        "context": 5.907,
+        "generation": 1.551,
+        "recommendations": 22.793,
+        "total": 41.242
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1386,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "mmr",
+      "wall_ms": 68.36470001144335,
+      "timings_ms": {
+        "retrieval": 30.937,
+        "rerank": 0.772,
+        "context": 4.464,
+        "generation": 1.511,
+        "recommendations": 30.097,
+        "total": 68.295
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 865,
+      "prompt_tokens_estimate": 1492,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "hybrid",
+      "wall_ms": 36.72129998449236,
+      "timings_ms": {
+        "retrieval": 21.975,
+        "rerank": 0.65,
+        "context": 4.258,
+        "generation": 1.513,
+        "recommendations": 7.99,
+        "total": 36.663
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 864,
+      "prompt_tokens_estimate": 1491,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "bm25",
+      "wall_ms": 15.427700011059642,
+      "timings_ms": {
+        "retrieval": 1.595,
+        "rerank": 0.002,
+        "context": 4.309,
+        "generation": 1.334,
+        "recommendations": 7.717,
+        "total": 15.382
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 788,
+      "prompt_tokens_estimate": 1413,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "semantic",
+      "wall_ms": 1558.023100020364,
+      "timings_ms": {
+        "retrieval": 1541.829,
+        "rerank": 0.688,
+        "context": 4.671,
+        "generation": 1.57,
+        "recommendations": 8.87,
+        "total": 1557.862
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 832,
+      "prompt_tokens_estimate": 1457,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "topk",
+      "wall_ms": 24.31010000873357,
+      "timings_ms": {
+        "retrieval": 9.32,
+        "rerank": 0.736,
+        "context": 4.817,
+        "generation": 1.654,
+        "recommendations": 7.5,
+        "total": 24.243
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 832,
+      "prompt_tokens_estimate": 1457,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "metadata",
+      "wall_ms": 27.56229997612536,
+      "timings_ms": {
+        "retrieval": 12.258,
+        "rerank": 0.002,
+        "context": 4.166,
+        "generation": 4.588,
+        "recommendations": 6.177,
+        "total": 27.492
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1384,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "mmr",
+      "wall_ms": 48.595700005535036,
+      "timings_ms": {
+        "retrieval": 33.52,
+        "rerank": 0.718,
+        "context": 5.094,
+        "generation": 1.49,
+        "recommendations": 7.449,
+        "total": 48.529
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 789,
+      "prompt_tokens_estimate": 1414,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "hybrid",
+      "wall_ms": 40.5023000203073,
+      "timings_ms": {
+        "retrieval": 25.575,
+        "rerank": 0.892,
+        "context": 4.496,
+        "generation": 1.483,
+        "recommendations": 7.634,
+        "total": 40.44
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 788,
+      "prompt_tokens_estimate": 1413,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "bm25",
+      "wall_ms": 14.543000026606023,
+      "timings_ms": {
+        "retrieval": 1.916,
+        "rerank": 0.002,
+        "context": 3.89,
+        "generation": 1.366,
+        "recommendations": 7.042,
+        "total": 14.489
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 733,
+      "prompt_tokens_estimate": 1360,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "semantic",
+      "wall_ms": 1473.58750004787,
+      "timings_ms": {
+        "retrieval": 1458.069,
+        "rerank": 0.675,
+        "context": 4.009,
+        "generation": 1.525,
+        "recommendations": 8.911,
+        "total": 1473.529
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 872,
+      "prompt_tokens_estimate": 1499,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "topk",
+      "wall_ms": 26.527300011366606,
+      "timings_ms": {
+        "retrieval": 9.253,
+        "rerank": 0.758,
+        "context": 7.338,
+        "generation": 1.515,
+        "recommendations": 7.297,
+        "total": 26.478
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 872,
+      "prompt_tokens_estimate": 1499,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "metadata",
+      "wall_ms": 24.853000009898096,
+      "timings_ms": {
+        "retrieval": 12.098,
+        "rerank": 0.002,
+        "context": 3.805,
+        "generation": 1.473,
+        "recommendations": 6.89,
+        "total": 24.791
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1386,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "mmr",
+      "wall_ms": 39.028899976983666,
+      "timings_ms": {
+        "retrieval": 24.382,
+        "rerank": 0.749,
+        "context": 4.191,
+        "generation": 1.723,
+        "recommendations": 7.638,
+        "total": 38.97
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 880,
+      "prompt_tokens_estimate": 1507,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "hybrid",
+      "wall_ms": 36.304500012192875,
+      "timings_ms": {
+        "retrieval": 21.884,
+        "rerank": 1.098,
+        "context": 4.329,
+        "generation": 1.52,
+        "recommendations": 7.102,
+        "total": 36.243
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 879,
+      "prompt_tokens_estimate": 1506,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "bm25",
+      "wall_ms": 32.339800032787025,
+      "timings_ms": {
+        "retrieval": 1.846,
+        "rerank": 0.002,
+        "context": 4.157,
+        "generation": 1.543,
+        "recommendations": 24.476,
+        "total": 32.284
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 855,
+      "prompt_tokens_estimate": 1482,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "semantic",
+      "wall_ms": 1480.5889999843203,
+      "timings_ms": {
+        "retrieval": 1466.27,
+        "rerank": 0.864,
+        "context": 5.173,
+        "generation": 1.664,
+        "recommendations": 6.276,
+        "total": 1480.53
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 860,
+      "prompt_tokens_estimate": 1487,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "topk",
+      "wall_ms": 22.223500011023134,
+      "timings_ms": {
+        "retrieval": 8.95,
+        "rerank": 0.759,
+        "context": 4.653,
+        "generation": 1.566,
+        "recommendations": 5.934,
+        "total": 22.145
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 860,
+      "prompt_tokens_estimate": 1487,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "metadata",
+      "wall_ms": 21.755399997346103,
+      "timings_ms": {
+        "retrieval": 9.36,
+        "rerank": 0.002,
+        "context": 3.904,
+        "generation": 1.537,
+        "recommendations": 6.616,
+        "total": 21.698
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1386,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "mmr",
+      "wall_ms": 54.72189997090027,
+      "timings_ms": {
+        "retrieval": 41.667,
+        "rerank": 0.753,
+        "context": 3.914,
+        "generation": 1.456,
+        "recommendations": 6.632,
+        "total": 54.663
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 769,
+      "prompt_tokens_estimate": 1396,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "hybrid",
+      "wall_ms": 32.92420000070706,
+      "timings_ms": {
+        "retrieval": 20.925,
+        "rerank": 0.726,
+        "context": 4.431,
+        "generation": 1.523,
+        "recommendations": 4.99,
+        "total": 32.866
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 748,
+      "prompt_tokens_estimate": 1375,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "bm25",
+      "wall_ms": 14.003899996168911,
+      "timings_ms": {
+        "retrieval": 1.652,
+        "rerank": 0.002,
+        "context": 4.972,
+        "generation": 1.249,
+        "recommendations": 5.812,
+        "total": 13.934
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 852,
+      "prompt_tokens_estimate": 1478,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "semantic",
+      "wall_ms": 1496.8146999599412,
+      "timings_ms": {
+        "retrieval": 1479.552,
+        "rerank": 1.576,
+        "context": 6.243,
+        "generation": 1.803,
+        "recommendations": 7.351,
+        "total": 1496.762
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 860,
+      "prompt_tokens_estimate": 1486,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "topk",
+      "wall_ms": 21.49359998293221,
+      "timings_ms": {
+        "retrieval": 8.22,
+        "rerank": 0.728,
+        "context": 4.732,
+        "generation": 1.269,
+        "recommendations": 6.265,
+        "total": 21.418
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 860,
+      "prompt_tokens_estimate": 1486,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "metadata",
+      "wall_ms": 22.48789998702705,
+      "timings_ms": {
+        "retrieval": 10.39,
+        "rerank": 0.003,
+        "context": 4.004,
+        "generation": 1.399,
+        "recommendations": 6.367,
+        "total": 22.433
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1385,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "mmr",
+      "wall_ms": 40.90449999785051,
+      "timings_ms": {
+        "retrieval": 27.766,
+        "rerank": 0.804,
+        "context": 4.116,
+        "generation": 1.416,
+        "recommendations": 6.494,
+        "total": 40.851
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 751,
+      "prompt_tokens_estimate": 1377,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "hybrid",
+      "wall_ms": 37.68160002073273,
+      "timings_ms": {
+        "retrieval": 23.229,
+        "rerank": 0.728,
+        "context": 4.991,
+        "generation": 2.105,
+        "recommendations": 6.077,
+        "total": 37.626
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 860,
+      "prompt_tokens_estimate": 1486,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "bm25",
+      "wall_ms": 14.211100002285093,
+      "timings_ms": {
+        "retrieval": 2.018,
+        "rerank": 0.002,
+        "context": 4.551,
+        "generation": 1.361,
+        "recommendations": 5.878,
+        "total": 14.159
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 792,
+      "prompt_tokens_estimate": 1420,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "semantic",
+      "wall_ms": 1497.9053999995813,
+      "timings_ms": {
+        "retrieval": 1484.755,
+        "rerank": 0.807,
+        "context": 4.549,
+        "generation": 1.485,
+        "recommendations": 5.944,
+        "total": 1497.848
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 838,
+      "prompt_tokens_estimate": 1466,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "topk",
+      "wall_ms": 22.813300020061433,
+      "timings_ms": {
+        "retrieval": 8.788,
+        "rerank": 0.894,
+        "context": 4.987,
+        "generation": 1.616,
+        "recommendations": 6.187,
+        "total": 22.755
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 838,
+      "prompt_tokens_estimate": 1466,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "metadata",
+      "wall_ms": 22.658700007013977,
+      "timings_ms": {
+        "retrieval": 10.783,
+        "rerank": 0.002,
+        "context": 4.119,
+        "generation": 1.515,
+        "recommendations": 5.859,
+        "total": 22.606
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1387,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "mmr",
+      "wall_ms": 62.77209997642785,
+      "timings_ms": {
+        "retrieval": 47.769,
+        "rerank": 1.674,
+        "context": 4.661,
+        "generation": 1.907,
+        "recommendations": 6.406,
+        "total": 62.709
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 838,
+      "prompt_tokens_estimate": 1466,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "hybrid",
+      "wall_ms": 38.454500027000904,
+      "timings_ms": {
+        "retrieval": 26.457,
+        "rerank": 0.778,
+        "context": 4.206,
+        "generation": 1.529,
+        "recommendations": 5.104,
+        "total": 38.392
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 792,
+      "prompt_tokens_estimate": 1420,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "bm25",
+      "wall_ms": 14.645899995230138,
+      "timings_ms": {
+        "retrieval": 2.137,
+        "rerank": 0.002,
+        "context": 4.145,
+        "generation": 1.548,
+        "recommendations": 6.259,
+        "total": 14.595
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 830,
+      "prompt_tokens_estimate": 1464,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "semantic",
+      "wall_ms": 1473.5142000135966,
+      "timings_ms": {
+        "retrieval": 1458.121,
+        "rerank": 0.905,
+        "context": 4.531,
+        "generation": 1.59,
+        "recommendations": 7.956,
+        "total": 1473.459
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 838,
+      "prompt_tokens_estimate": 1472,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "topk",
+      "wall_ms": 25.710700021591038,
+      "timings_ms": {
+        "retrieval": 9.031,
+        "rerank": 0.84,
+        "context": 5.427,
+        "generation": 1.653,
+        "recommendations": 8.347,
+        "total": 25.651
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 838,
+      "prompt_tokens_estimate": 1472,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "metadata",
+      "wall_ms": 23.063800006639212,
+      "timings_ms": {
+        "retrieval": 10.6,
+        "rerank": 0.002,
+        "context": 4.32,
+        "generation": 1.521,
+        "recommendations": 6.009,
+        "total": 23.005
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1393,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "mmr",
+      "wall_ms": 44.59000000497326,
+      "timings_ms": {
+        "retrieval": 31.11,
+        "rerank": 0.852,
+        "context": 4.532,
+        "generation": 1.754,
+        "recommendations": 5.898,
+        "total": 44.536
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 838,
+      "prompt_tokens_estimate": 1472,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "hybrid",
+      "wall_ms": 39.37109996331856,
+      "timings_ms": {
+        "retrieval": 23.492,
+        "rerank": 0.661,
+        "context": 4.979,
+        "generation": 1.368,
+        "recommendations": 7.751,
+        "total": 38.609
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 830,
+      "prompt_tokens_estimate": 1464,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "bm25",
+      "wall_ms": 13.852199946995825,
+      "timings_ms": {
+        "retrieval": 1.215,
+        "rerank": 0.001,
+        "context": 3.794,
+        "generation": 1.084,
+        "recommendations": 7.516,
+        "total": 13.8
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 806,
+      "prompt_tokens_estimate": 1429,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "semantic",
+      "wall_ms": 1483.64239995135,
+      "timings_ms": {
+        "retrieval": 1470.954,
+        "rerank": 0.72,
+        "context": 4.104,
+        "generation": 1.349,
+        "recommendations": 6.227,
+        "total": 1483.583
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 811,
+      "prompt_tokens_estimate": 1434,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "topk",
+      "wall_ms": 21.453899971675128,
+      "timings_ms": {
+        "retrieval": 8.511,
+        "rerank": 0.676,
+        "context": 4.535,
+        "generation": 1.52,
+        "recommendations": 5.943,
+        "total": 21.398
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 811,
+      "prompt_tokens_estimate": 1434,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "metadata",
+      "wall_ms": 21.062800020445138,
+      "timings_ms": {
+        "retrieval": 9.94,
+        "rerank": 0.002,
+        "context": 3.748,
+        "generation": 1.266,
+        "recommendations": 5.834,
+        "total": 21.008
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1382,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "mmr",
+      "wall_ms": 36.5696000517346,
+      "timings_ms": {
+        "retrieval": 23.46,
+        "rerank": 0.629,
+        "context": 4.563,
+        "generation": 1.423,
+        "recommendations": 6.225,
+        "total": 36.516
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 811,
+      "prompt_tokens_estimate": 1434,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "hybrid",
+      "wall_ms": 33.095300022978336,
+      "timings_ms": {
+        "retrieval": 20.473,
+        "rerank": 0.618,
+        "context": 4.117,
+        "generation": 1.615,
+        "recommendations": 6.004,
+        "total": 33.033
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 806,
+      "prompt_tokens_estimate": 1429,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "bm25",
+      "wall_ms": 14.101699984166771,
+      "timings_ms": {
+        "retrieval": 1.774,
+        "rerank": 0.002,
+        "context": 4.165,
+        "generation": 1.36,
+        "recommendations": 6.524,
+        "total": 14.05
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 822,
+      "prompt_tokens_estimate": 1446,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "semantic",
+      "wall_ms": 1527.5917999679223,
+      "timings_ms": {
+        "retrieval": 1513.883,
+        "rerank": 0.74,
+        "context": 4.432,
+        "generation": 1.762,
+        "recommendations": 6.472,
+        "total": 1527.536
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 811,
+      "prompt_tokens_estimate": 1435,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "topk",
+      "wall_ms": 24.262299994006753,
+      "timings_ms": {
+        "retrieval": 9.797,
+        "rerank": 1.456,
+        "context": 4.628,
+        "generation": 1.296,
+        "recommendations": 6.768,
+        "total": 24.204
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 811,
+      "prompt_tokens_estimate": 1435,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "metadata",
+      "wall_ms": 25.454999995417893,
+      "timings_ms": {
+        "retrieval": 12.565,
+        "rerank": 0.002,
+        "context": 4.053,
+        "generation": 2.052,
+        "recommendations": 6.478,
+        "total": 25.395
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1383,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "mmr",
+      "wall_ms": 52.1186999976635,
+      "timings_ms": {
+        "retrieval": 38.461,
+        "rerank": 0.685,
+        "context": 4.849,
+        "generation": 1.522,
+        "recommendations": 6.301,
+        "total": 52.051
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 782,
+      "prompt_tokens_estimate": 1406,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "hybrid",
+      "wall_ms": 39.395300031173974,
+      "timings_ms": {
+        "retrieval": 26.207,
+        "rerank": 0.704,
+        "context": 4.544,
+        "generation": 1.434,
+        "recommendations": 6.208,
+        "total": 39.331
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 819,
+      "prompt_tokens_estimate": 1443,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "bm25",
+      "wall_ms": 13.10919999377802,
+      "timings_ms": {
+        "retrieval": 2.522,
+        "rerank": 0.002,
+        "context": 3.49,
+        "generation": 1.402,
+        "recommendations": 5.361,
+        "total": 13.06
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 700,
+      "prompt_tokens_estimate": 1327,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "semantic",
+      "wall_ms": 1478.4402000368573,
+      "timings_ms": {
+        "retrieval": 1462.861,
+        "rerank": 0.909,
+        "context": 5.065,
+        "generation": 1.498,
+        "recommendations": 7.793,
+        "total": 1478.386
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 834,
+      "prompt_tokens_estimate": 1461,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "topk",
+      "wall_ms": 24.759799998719245,
+      "timings_ms": {
+        "retrieval": 8.596,
+        "rerank": 1.945,
+        "context": 4.723,
+        "generation": 1.513,
+        "recommendations": 7.644,
+        "total": 24.699
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 834,
+      "prompt_tokens_estimate": 1461,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "metadata",
+      "wall_ms": 28.222299995832145,
+      "timings_ms": {
+        "retrieval": 11.399,
+        "rerank": 0.003,
+        "context": 4.224,
+        "generation": 4.609,
+        "recommendations": 7.345,
+        "total": 28.15
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1386,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "mmr",
+      "wall_ms": 56.86980002792552,
+      "timings_ms": {
+        "retrieval": 38.033,
+        "rerank": 0.8,
+        "context": 5.548,
+        "generation": 1.638,
+        "recommendations": 10.472,
+        "total": 56.797
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 834,
+      "prompt_tokens_estimate": 1461,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "hybrid",
+      "wall_ms": 36.24320001108572,
+      "timings_ms": {
+        "retrieval": 23.197,
+        "rerank": 0.738,
+        "context": 4.133,
+        "generation": 1.657,
+        "recommendations": 6.132,
+        "total": 36.184
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 711,
+      "prompt_tokens_estimate": 1338,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "bm25",
+      "wall_ms": 25.704599975142628,
+      "timings_ms": {
+        "retrieval": 1.872,
+        "rerank": 0.002,
+        "context": 3.67,
+        "generation": 1.292,
+        "recommendations": 18.586,
+        "total": 25.645
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 732,
+      "prompt_tokens_estimate": 1360,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "semantic",
+      "wall_ms": 1464.5285999868065,
+      "timings_ms": {
+        "retrieval": 1450.409,
+        "rerank": 0.767,
+        "context": 4.437,
+        "generation": 1.746,
+        "recommendations": 6.586,
+        "total": 1464.472
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 703,
+      "prompt_tokens_estimate": 1331,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "topk",
+      "wall_ms": 23.811999999452382,
+      "timings_ms": {
+        "retrieval": 11.542,
+        "rerank": 0.586,
+        "context": 3.154,
+        "generation": 1.47,
+        "recommendations": 6.745,
+        "total": 23.765
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 703,
+      "prompt_tokens_estimate": 1331,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "metadata",
+      "wall_ms": 22.383200004696846,
+      "timings_ms": {
+        "retrieval": 9.605,
+        "rerank": 0.002,
+        "context": 4.639,
+        "generation": 1.128,
+        "recommendations": 6.446,
+        "total": 22.325
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1387,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "mmr",
+      "wall_ms": 51.267299975734204,
+      "timings_ms": {
+        "retrieval": 37.829,
+        "rerank": 0.657,
+        "context": 3.476,
+        "generation": 1.558,
+        "recommendations": 7.399,
+        "total": 51.21
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 703,
+      "prompt_tokens_estimate": 1331,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "hybrid",
+      "wall_ms": 35.1601000293158,
+      "timings_ms": {
+        "retrieval": 21.799,
+        "rerank": 0.654,
+        "context": 4.609,
+        "generation": 1.457,
+        "recommendations": 6.275,
+        "total": 35.097
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 732,
+      "prompt_tokens_estimate": 1360,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "bm25",
+      "wall_ms": 14.296400011517107,
+      "timings_ms": {
+        "retrieval": 1.65,
+        "rerank": 0.002,
+        "context": 3.726,
+        "generation": 1.713,
+        "recommendations": 6.861,
+        "total": 14.246
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 660,
+      "prompt_tokens_estimate": 1289,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "semantic",
+      "wall_ms": 1478.022499999497,
+      "timings_ms": {
+        "retrieval": 1464.646,
+        "rerank": 0.608,
+        "context": 3.588,
+        "generation": 1.766,
+        "recommendations": 7.079,
+        "total": 1477.966
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 590,
+      "prompt_tokens_estimate": 1219,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "topk",
+      "wall_ms": 20.52050002384931,
+      "timings_ms": {
+        "retrieval": 8.919,
+        "rerank": 0.953,
+        "context": 2.756,
+        "generation": 1.49,
+        "recommendations": 6.014,
+        "total": 20.454
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 590,
+      "prompt_tokens_estimate": 1219,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "metadata",
+      "wall_ms": 22.244199994020164,
+      "timings_ms": {
+        "retrieval": 10.185,
+        "rerank": 0.003,
+        "context": 4.04,
+        "generation": 1.839,
+        "recommendations": 5.756,
+        "total": 22.174
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "mmr",
+      "wall_ms": 39.51899998355657,
+      "timings_ms": {
+        "retrieval": 25.754,
+        "rerank": 0.74,
+        "context": 3.878,
+        "generation": 1.565,
+        "recommendations": 7.22,
+        "total": 39.459
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 640,
+      "prompt_tokens_estimate": 1269,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "hybrid",
+      "wall_ms": 35.42809997452423,
+      "timings_ms": {
+        "retrieval": 21.299,
+        "rerank": 0.738,
+        "context": 3.913,
+        "generation": 1.385,
+        "recommendations": 7.72,
+        "total": 35.351
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 660,
+      "prompt_tokens_estimate": 1289,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "bm25",
+      "wall_ms": 15.144600009080023,
+      "timings_ms": {
+        "retrieval": 1.948,
+        "rerank": 0.002,
+        "context": 4.466,
+        "generation": 1.562,
+        "recommendations": 6.779,
+        "total": 15.082
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 806,
+      "prompt_tokens_estimate": 1434,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "semantic",
+      "wall_ms": 1552.3353000171483,
+      "timings_ms": {
+        "retrieval": 1537.134,
+        "rerank": 0.836,
+        "context": 4.288,
+        "generation": 1.574,
+        "recommendations": 8.183,
+        "total": 1552.273
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1387,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "topk",
+      "wall_ms": 24.15040001505986,
+      "timings_ms": {
+        "retrieval": 9.935,
+        "rerank": 0.766,
+        "context": 4.656,
+        "generation": 1.525,
+        "recommendations": 6.901,
+        "total": 24.09
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1387,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "metadata",
+      "wall_ms": 24.27600004011765,
+      "timings_ms": {
+        "retrieval": 10.141,
+        "rerank": 0.002,
+        "context": 4.19,
+        "generation": 1.538,
+        "recommendations": 7.996,
+        "total": 24.214
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1387,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "mmr",
+      "wall_ms": 43.915800051763654,
+      "timings_ms": {
+        "retrieval": 29.54,
+        "rerank": 0.787,
+        "context": 5.084,
+        "generation": 1.38,
+        "recommendations": 6.752,
+        "total": 43.855
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 750,
+      "prompt_tokens_estimate": 1378,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "hybrid",
+      "wall_ms": 37.81629999866709,
+      "timings_ms": {
+        "retrieval": 23.837,
+        "rerank": 0.761,
+        "context": 4.208,
+        "generation": 1.559,
+        "recommendations": 7.064,
+        "total": 37.723
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 785,
+      "prompt_tokens_estimate": 1413,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "bm25",
+      "wall_ms": 13.488000025972724,
+      "timings_ms": {
+        "retrieval": 1.657,
+        "rerank": 0.002,
+        "context": 3.893,
+        "generation": 1.381,
+        "recommendations": 6.26,
+        "total": 13.439
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 774,
+      "prompt_tokens_estimate": 1399,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "semantic",
+      "wall_ms": 1417.8482999559492,
+      "timings_ms": {
+        "retrieval": 1405.389,
+        "rerank": 0.699,
+        "context": 3.716,
+        "generation": 1.399,
+        "recommendations": 6.394,
+        "total": 1417.793
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 697,
+      "prompt_tokens_estimate": 1322,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "topk",
+      "wall_ms": 20.586300001014024,
+      "timings_ms": {
+        "retrieval": 8.523,
+        "rerank": 0.632,
+        "context": 3.792,
+        "generation": 1.395,
+        "recommendations": 5.946,
+        "total": 20.514
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 697,
+      "prompt_tokens_estimate": 1322,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "metadata",
+      "wall_ms": 19.78540001437068,
+      "timings_ms": {
+        "retrieval": 9.873,
+        "rerank": 0.002,
+        "context": 3.28,
+        "generation": 1.251,
+        "recommendations": 5.03,
+        "total": 19.715
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1384,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "mmr",
+      "wall_ms": 37.26700000697747,
+      "timings_ms": {
+        "retrieval": 24.286,
+        "rerank": 0.733,
+        "context": 4.129,
+        "generation": 1.398,
+        "recommendations": 6.402,
+        "total": 37.201
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 802,
+      "prompt_tokens_estimate": 1427,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "hybrid",
+      "wall_ms": 32.35359996324405,
+      "timings_ms": {
+        "retrieval": 20.352,
+        "rerank": 0.736,
+        "context": 3.719,
+        "generation": 1.337,
+        "recommendations": 5.92,
+        "total": 32.275
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 820,
+      "prompt_tokens_estimate": 1445,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "bm25",
+      "wall_ms": 12.714400014374405,
+      "timings_ms": {
+        "retrieval": 1.337,
+        "rerank": 0.002,
+        "context": 3.542,
+        "generation": 1.391,
+        "recommendations": 6.082,
+        "total": 12.643
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 640,
+      "prompt_tokens_estimate": 1267,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "semantic",
+      "wall_ms": 1417.2761000227183,
+      "timings_ms": {
+        "retrieval": 1404.891,
+        "rerank": 0.764,
+        "context": 4.218,
+        "generation": 1.482,
+        "recommendations": 5.603,
+        "total": 1417.217
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 738,
+      "prompt_tokens_estimate": 1365,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "2 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "topk",
+      "wall_ms": 20.29489999404177,
+      "timings_ms": {
+        "retrieval": 8.03,
+        "rerank": 0.657,
+        "context": 2.995,
+        "generation": 1.201,
+        "recommendations": 7.076,
+        "total": 20.23
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 738,
+      "prompt_tokens_estimate": 1365,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "2 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "metadata",
+      "wall_ms": 23.758299998007715,
+      "timings_ms": {
+        "retrieval": 10.613,
+        "rerank": 0.003,
+        "context": 4.098,
+        "generation": 1.509,
+        "recommendations": 7.146,
+        "total": 23.662
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1386,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "mmr",
+      "wall_ms": 37.258800002746284,
+      "timings_ms": {
+        "retrieval": 24.672,
+        "rerank": 0.73,
+        "context": 3.65,
+        "generation": 1.513,
+        "recommendations": 6.302,
+        "total": 37.185
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 645,
+      "prompt_tokens_estimate": 1272,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "2 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "hybrid",
+      "wall_ms": 33.72169996146113,
+      "timings_ms": {
+        "retrieval": 21.684,
+        "rerank": 0.668,
+        "context": 3.152,
+        "generation": 1.246,
+        "recommendations": 6.609,
+        "total": 33.65
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 640,
+      "prompt_tokens_estimate": 1267,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "bm25",
+      "wall_ms": 29.292499995790422,
+      "timings_ms": {
+        "retrieval": 1.634,
+        "rerank": 0.002,
+        "context": 4.004,
+        "generation": 1.377,
+        "recommendations": 21.981,
+        "total": 29.223
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 764,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "semantic",
+      "wall_ms": 1429.0497999754734,
+      "timings_ms": {
+        "retrieval": 1414.215,
+        "rerank": 0.763,
+        "context": 5.997,
+        "generation": 1.513,
+        "recommendations": 6.245,
+        "total": 1428.983
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 760,
+      "prompt_tokens_estimate": 1384,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "topk",
+      "wall_ms": 30.493600002955645,
+      "timings_ms": {
+        "retrieval": 14.856,
+        "rerank": 0.81,
+        "context": 6.209,
+        "generation": 2.741,
+        "recommendations": 5.549,
+        "total": 30.41
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 760,
+      "prompt_tokens_estimate": 1384,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "metadata",
+      "wall_ms": 28.939699986949563,
+      "timings_ms": {
+        "retrieval": 14.228,
+        "rerank": 0.003,
+        "context": 4.143,
+        "generation": 1.516,
+        "recommendations": 8.672,
+        "total": 28.835
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1383,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "mmr",
+      "wall_ms": 41.83149995515123,
+      "timings_ms": {
+        "retrieval": 27.06,
+        "rerank": 2.659,
+        "context": 3.9,
+        "generation": 1.447,
+        "recommendations": 6.457,
+        "total": 41.757
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 653,
+      "prompt_tokens_estimate": 1277,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "hybrid",
+      "wall_ms": 35.791900008916855,
+      "timings_ms": {
+        "retrieval": 23.378,
+        "rerank": 0.794,
+        "context": 4.172,
+        "generation": 1.431,
+        "recommendations": 5.728,
+        "total": 35.738
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 760,
+      "prompt_tokens_estimate": 1384,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "bm25",
+      "wall_ms": 13.455000007525086,
+      "timings_ms": {
+        "retrieval": 1.815,
+        "rerank": 0.002,
+        "context": 3.997,
+        "generation": 1.56,
+        "recommendations": 5.475,
+        "total": 13.402
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 763,
+      "prompt_tokens_estimate": 1391,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "semantic",
+      "wall_ms": 1494.2303000134416,
+      "timings_ms": {
+        "retrieval": 1480.447,
+        "rerank": 0.786,
+        "context": 5.068,
+        "generation": 1.629,
+        "recommendations": 5.968,
+        "total": 1494.179
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 747,
+      "prompt_tokens_estimate": 1375,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "topk",
+      "wall_ms": 29.281499970238656,
+      "timings_ms": {
+        "retrieval": 15.62,
+        "rerank": 1.415,
+        "context": 4.295,
+        "generation": 1.564,
+        "recommendations": 6.093,
+        "total": 29.219
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 747,
+      "prompt_tokens_estimate": 1375,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "metadata",
+      "wall_ms": 30.713099986314774,
+      "timings_ms": {
+        "retrieval": 15.017,
+        "rerank": 0.002,
+        "context": 4.202,
+        "generation": 1.935,
+        "recommendations": 9.193,
+        "total": 30.654
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1387,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "mmr",
+      "wall_ms": 40.37200001766905,
+      "timings_ms": {
+        "retrieval": 28.087,
+        "rerank": 0.781,
+        "context": 4.556,
+        "generation": 1.459,
+        "recommendations": 4.893,
+        "total": 40.319
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 747,
+      "prompt_tokens_estimate": 1375,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "hybrid",
+      "wall_ms": 35.656799969729036,
+      "timings_ms": {
+        "retrieval": 22.846,
+        "rerank": 1.404,
+        "context": 4.161,
+        "generation": 1.521,
+        "recommendations": 5.42,
+        "total": 35.585
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 763,
+      "prompt_tokens_estimate": 1391,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "bm25",
+      "wall_ms": 13.879199977964163,
+      "timings_ms": {
+        "retrieval": 1.777,
+        "rerank": 0.002,
+        "context": 4.315,
+        "generation": 1.302,
+        "recommendations": 6.164,
+        "total": 13.833
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 790,
+      "prompt_tokens_estimate": 1416,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "semantic",
+      "wall_ms": 1483.4600999602117,
+      "timings_ms": {
+        "retrieval": 1469.551,
+        "rerank": 0.917,
+        "context": 4.589,
+        "generation": 1.609,
+        "recommendations": 6.511,
+        "total": 1483.404
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 811,
+      "prompt_tokens_estimate": 1437,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "topk",
+      "wall_ms": 23.47000001464039,
+      "timings_ms": {
+        "retrieval": 9.535,
+        "rerank": 0.815,
+        "context": 4.643,
+        "generation": 1.575,
+        "recommendations": 6.534,
+        "total": 23.375
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 811,
+      "prompt_tokens_estimate": 1437,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "metadata",
+      "wall_ms": 21.529800025746226,
+      "timings_ms": {
+        "retrieval": 10.048,
+        "rerank": 0.002,
+        "context": 3.956,
+        "generation": 1.474,
+        "recommendations": 5.685,
+        "total": 21.471
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1385,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "mmr",
+      "wall_ms": 46.01559997536242,
+      "timings_ms": {
+        "retrieval": 34.555,
+        "rerank": 0.695,
+        "context": 3.351,
+        "generation": 1.396,
+        "recommendations": 5.693,
+        "total": 45.965
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 659,
+      "prompt_tokens_estimate": 1285,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "hybrid",
+      "wall_ms": 33.6696999729611,
+      "timings_ms": {
+        "retrieval": 20.199,
+        "rerank": 0.726,
+        "context": 4.456,
+        "generation": 1.433,
+        "recommendations": 6.564,
+        "total": 33.622
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 808,
+      "prompt_tokens_estimate": 1434,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "bm25",
+      "wall_ms": 12.548099970445037,
+      "timings_ms": {
+        "retrieval": 1.399,
+        "rerank": 0.002,
+        "context": 3.516,
+        "generation": 1.317,
+        "recommendations": 5.86,
+        "total": 12.5
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 704,
+      "prompt_tokens_estimate": 1329,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "semantic",
+      "wall_ms": 1428.2596000120975,
+      "timings_ms": {
+        "retrieval": 1411.992,
+        "rerank": 0.872,
+        "context": 5.615,
+        "generation": 2.959,
+        "recommendations": 6.555,
+        "total": 1428.196
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 826,
+      "prompt_tokens_estimate": 1451,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "topk",
+      "wall_ms": 23.798200010787696,
+      "timings_ms": {
+        "retrieval": 9.641,
+        "rerank": 1.263,
+        "context": 4.663,
+        "generation": 1.399,
+        "recommendations": 6.545,
+        "total": 23.735
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 826,
+      "prompt_tokens_estimate": 1451,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "metadata",
+      "wall_ms": 23.691799957305193,
+      "timings_ms": {
+        "retrieval": 11.33,
+        "rerank": 0.002,
+        "context": 4.181,
+        "generation": 1.453,
+        "recommendations": 6.374,
+        "total": 23.626
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1384,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "mmr",
+      "wall_ms": 39.41169998142868,
+      "timings_ms": {
+        "retrieval": 26.539,
+        "rerank": 0.97,
+        "context": 3.808,
+        "generation": 1.399,
+        "recommendations": 6.417,
+        "total": 39.352
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 717,
+      "prompt_tokens_estimate": 1342,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "hybrid",
+      "wall_ms": 34.831699973437935,
+      "timings_ms": {
+        "retrieval": 23.622,
+        "rerank": 0.629,
+        "context": 3.531,
+        "generation": 1.333,
+        "recommendations": 5.418,
+        "total": 34.774
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 683,
+      "prompt_tokens_estimate": 1308,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "bm25",
+      "wall_ms": 13.647999963723123,
+      "timings_ms": {
+        "retrieval": 1.502,
+        "rerank": 0.001,
+        "context": 4.055,
+        "generation": 1.437,
+        "recommendations": 6.369,
+        "total": 13.599
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 764,
+      "prompt_tokens_estimate": 1388,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "semantic",
+      "wall_ms": 1413.8879000092857,
+      "timings_ms": {
+        "retrieval": 1397.768,
+        "rerank": 0.81,
+        "context": 4.399,
+        "generation": 1.383,
+        "recommendations": 9.201,
+        "total": 1413.827
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 815,
+      "prompt_tokens_estimate": 1439,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "topk",
+      "wall_ms": 26.952700049150735,
+      "timings_ms": {
+        "retrieval": 12.542,
+        "rerank": 0.789,
+        "context": 4.405,
+        "generation": 1.472,
+        "recommendations": 7.406,
+        "total": 26.891
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 815,
+      "prompt_tokens_estimate": 1439,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "metadata",
+      "wall_ms": 21.602299995720387,
+      "timings_ms": {
+        "retrieval": 9.602,
+        "rerank": 0.002,
+        "context": 4.057,
+        "generation": 1.476,
+        "recommendations": 6.102,
+        "total": 21.54
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1383,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "mmr",
+      "wall_ms": 37.90269995806739,
+      "timings_ms": {
+        "retrieval": 23.958,
+        "rerank": 0.714,
+        "context": 4.701,
+        "generation": 1.599,
+        "recommendations": 6.62,
+        "total": 37.842
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 815,
+      "prompt_tokens_estimate": 1439,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "hybrid",
+      "wall_ms": 38.08289999142289,
+      "timings_ms": {
+        "retrieval": 24.928,
+        "rerank": 0.612,
+        "context": 4.071,
+        "generation": 1.476,
+        "recommendations": 6.689,
+        "total": 38.018
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 841,
+      "prompt_tokens_estimate": 1465,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "bm25",
+      "wall_ms": 13.520300039090216,
+      "timings_ms": {
+        "retrieval": 1.627,
+        "rerank": 0.002,
+        "context": 3.948,
+        "generation": 1.424,
+        "recommendations": 6.262,
+        "total": 13.47
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 773,
+      "prompt_tokens_estimate": 1396,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "semantic",
+      "wall_ms": 1432.1830999688245,
+      "timings_ms": {
+        "retrieval": 1417.393,
+        "rerank": 0.636,
+        "context": 5.5,
+        "generation": 1.486,
+        "recommendations": 6.909,
+        "total": 1432.127
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 589,
+      "prompt_tokens_estimate": 1212,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "topk",
+      "wall_ms": 25.23309999378398,
+      "timings_ms": {
+        "retrieval": 11.675,
+        "rerank": 0.558,
+        "context": 3.258,
+        "generation": 1.32,
+        "recommendations": 8.116,
+        "total": 25.168
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 589,
+      "prompt_tokens_estimate": 1212,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "metadata",
+      "wall_ms": 21.737399976700544,
+      "timings_ms": {
+        "retrieval": 9.121,
+        "rerank": 0.002,
+        "context": 3.78,
+        "generation": 2.3,
+        "recommendations": 6.247,
+        "total": 21.685
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1382,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "mmr",
+      "wall_ms": 39.26059999503195,
+      "timings_ms": {
+        "retrieval": 26.43,
+        "rerank": 0.5,
+        "context": 3.818,
+        "generation": 1.365,
+        "recommendations": 6.877,
+        "total": 39.207
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 623,
+      "prompt_tokens_estimate": 1246,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "hybrid",
+      "wall_ms": 37.80449996702373,
+      "timings_ms": {
+        "retrieval": 23.472,
+        "rerank": 0.855,
+        "context": 4.082,
+        "generation": 1.36,
+        "recommendations": 7.814,
+        "total": 37.74
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 775,
+      "prompt_tokens_estimate": 1398,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "bm25",
+      "wall_ms": 13.470200006850064,
+      "timings_ms": {
+        "retrieval": 1.775,
+        "rerank": 0.002,
+        "context": 3.618,
+        "generation": 1.339,
+        "recommendations": 6.44,
+        "total": 13.421
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 651,
+      "prompt_tokens_estimate": 1275,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "semantic",
+      "wall_ms": 1466.9931000098586,
+      "timings_ms": {
+        "retrieval": 1453.909,
+        "rerank": 0.715,
+        "context": 4.004,
+        "generation": 1.373,
+        "recommendations": 6.705,
+        "total": 1466.937
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 651,
+      "prompt_tokens_estimate": 1275,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "topk",
+      "wall_ms": 46.05020000599325,
+      "timings_ms": {
+        "retrieval": 9.192,
+        "rerank": 23.383,
+        "context": 3.03,
+        "generation": 1.191,
+        "recommendations": 5.678,
+        "total": 45.996
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 651,
+      "prompt_tokens_estimate": 1275,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "metadata",
+      "wall_ms": 42.88349999114871,
+      "timings_ms": {
+        "retrieval": 28.881,
+        "rerank": 0.003,
+        "context": 4.928,
+        "generation": 1.997,
+        "recommendations": 6.798,
+        "total": 42.814
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1383,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "mmr",
+      "wall_ms": 39.00950000388548,
+      "timings_ms": {
+        "retrieval": 25.705,
+        "rerank": 0.692,
+        "context": 4.139,
+        "generation": 1.464,
+        "recommendations": 6.689,
+        "total": 38.945
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 651,
+      "prompt_tokens_estimate": 1275,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "hybrid",
+      "wall_ms": 35.31720000319183,
+      "timings_ms": {
+        "retrieval": 22.661,
+        "rerank": 0.928,
+        "context": 3.315,
+        "generation": 1.625,
+        "recommendations": 6.457,
+        "total": 35.256
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 651,
+      "prompt_tokens_estimate": 1275,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "bm25",
+      "wall_ms": 14.80860001174733,
+      "timings_ms": {
+        "retrieval": 1.375,
+        "rerank": 0.002,
+        "context": 4.445,
+        "generation": 1.473,
+        "recommendations": 7.209,
+        "total": 14.768
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 733,
+      "prompt_tokens_estimate": 1359,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "semantic",
+      "wall_ms": 1520.8788000163622,
+      "timings_ms": {
+        "retrieval": 1505.055,
+        "rerank": 1.953,
+        "context": 5.306,
+        "generation": 1.626,
+        "recommendations": 6.677,
+        "total": 1520.82
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 682,
+      "prompt_tokens_estimate": 1308,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "topk",
+      "wall_ms": 24.30570003343746,
+      "timings_ms": {
+        "retrieval": 9.318,
+        "rerank": 0.652,
+        "context": 4.298,
+        "generation": 1.401,
+        "recommendations": 8.296,
+        "total": 24.227
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 682,
+      "prompt_tokens_estimate": 1308,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "metadata",
+      "wall_ms": 23.047399998176843,
+      "timings_ms": {
+        "retrieval": 10.466,
+        "rerank": 0.001,
+        "context": 3.95,
+        "generation": 1.539,
+        "recommendations": 6.753,
+        "total": 22.993
+      },
+      "hits": 4,
+      "reranked": false,
+      "partial": false,
+      "context_tokens": 759,
+      "prompt_tokens_estimate": 1385,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": []
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "mmr",
+      "wall_ms": 51.19560001185164,
+      "timings_ms": {
+        "retrieval": 36.133,
+        "rerank": 1.446,
+        "context": 4.708,
+        "generation": 1.511,
+        "recommendations": 7.069,
+        "total": 51.135
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 734,
+      "prompt_tokens_estimate": 1360,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "hybrid",
+      "wall_ms": 35.261199984233826,
+      "timings_ms": {
+        "retrieval": 22.189,
+        "rerank": 0.679,
+        "context": 3.71,
+        "generation": 1.309,
+        "recommendations": 6.979,
+        "total": 35.182
+      },
+      "hits": 4,
+      "reranked": true,
+      "partial": false,
+      "context_tokens": 685,
+      "prompt_tokens_estimate": 1311,
+      "answer_tokens_estimate": 16,
+      "provider_token_usage": null,
+      "warnings": [
+        "1 retrieved block(s) contain possible prompt-injection wording. The text stays isolated as data and the answer prompt tells the model to ignore it."
+      ]
+    }
+  ]
+}

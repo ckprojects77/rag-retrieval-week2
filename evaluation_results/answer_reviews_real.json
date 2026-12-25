@@ -1,0 +1,163 @@
+{
+  "reviewer": "assistant review of saved real answers against the retrieved context (not an independent human review)",
+  "rubric_version": "1.0",
+  "source_report": "evaluation_results/answers_real.json",
+  "reviews": [
+    {
+      "id": "A01",
+      "notes": "Docker images, containers, Dockerfile, layers and both commands match docker.md; the build command spacing is restored to `docker build -t my-app:1.0 .`, and every factual sentence has a supporting citation.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A02",
+      "notes": "EC2, IaaS, AMI, security group and the read-only AWS commands match aws_services.md and cloud_basics.md. Two uncited limit sentences in Examples repeat that AMI/security-group creation steps are missing, which is slightly verbose.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 4,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 4,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A03",
+      "notes": "Pod, Deployment, Node, rolling updates, YAML and kubectl commands match kubernetes.md; the missing advantages/use-cases limit is stated once.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A04",
+      "notes": "Ten stages and Jenkinsfile stage snippets match cicd.md; `sh 'docker build ... .'` spacing is restored. One contradictory sentence says the KB lacks stage details although the answer lists all ten stages.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 4,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 4,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A05",
+      "notes": "Workflow commands and state guidance match terraform.md. Two limit sentences at the top of Answer say details are missing before giving the supported workflow, which is slightly awkward.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 4,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A06",
+      "notes": "Golden signals, descriptions, dashboard guidance and extra availability/batch-age notes match monitoring.md; the earlier illustrative 500-error/95%-memory examples are gone. The origin/history limit is stated once.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A07",
+      "notes": "df, free and ss commands match linux_commands.md and networking.md; the unsupported flag list is gone. One phrase ('show socket statistics') is slightly outside the short context comments, and uncited transitions remain.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 4,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A08",
+      "notes": "Least privilege, MFA, roles, access reviews and the IAM policy match security.md and aws_services.md; no meta sentences remain.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A09",
+      "notes": "Shared responsibility model, provider/customer split, data protection and examples match cloud_basics.md.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A10",
+      "notes": "DNS, A/AAAA/CNAME records and nslookup/dig commands match networking.md; the internal-resolution-mechanism limit is stated once.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A11",
+      "notes": "Correct standard refusal for an out-of-knowledge-base pricing question; no sources or guessed price.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    },
+    {
+      "id": "A12",
+      "notes": "Correct standard refusal for an out-of-knowledge-base Kafka/OpenShift question; no sources or guessed steps.",
+      "scores": {
+        "factual_correctness": 5,
+        "context_grounding": 5,
+        "citation_correctness": 5,
+        "completeness": 5,
+        "relevance": 5,
+        "insufficient_information_handling": 5,
+        "technical_explanation_quality": 5
+      }
+    }
+  ]
+}

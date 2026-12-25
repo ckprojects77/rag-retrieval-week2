@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-24T01:23:49+00:00",
+  "benchmark_version": "1.0",
+  "query": "Explain Docker containers and Kubernetes pods",
+  "settings": {
+    "top_k": 4,
+    "candidate_k": 20,
+    "lambda_param": 0.7,
+    "retrieve_repeats": 20,
+    "selection_repeats": 60,
+    "warmup_repeats_each": 2
+  },
+  "index": {
+    "chunks": 95,
+    "dimension": 3072,
+    "collection": "cloud_devops",
+    "query_embeddings": "deterministic hash embeddings (offline; not Gemini)",
+    "numpy_available": true,
+    "baseline_commit": "0d4228be44ff71c66c9cf1a0824229f712236124",
+    "baseline_source": "git show 0d4228be44ff71c66c9cf1a0824229f712236124:src/retrievers/mmr.py",
+    "after_source": "working tree src/retrievers/mmr.py"
+  },
+  "candidates_seen": 20,
+  "results": [
+    {
+      "label": "Full MMR retrieve",
+      "summary": {
+        "before": {
+          "count": 20.0,
+          "mean_ms": 33.66913500067312,
+          "median_ms": 33.81779999472201,
+          "p95_ms": 36.46820003632456,
+          "min_ms": 31.096899998374283,
+          "max_ms": 36.49799997219816
+        },
+        "after": {
+          "count": 20.0,
+          "mean_ms": 12.223940002149902,
+          "median_ms": 12.200100027257577,
+          "p95_ms": 14.084999973420054,
+          "min_ms": 10.738199984189123,
+          "max_ms": 14.367199968546629
+        },
+        "speedup_mean": 2.754360295841727
+      }
+    },
+    {
+      "label": "Selection only",
+      "summary": {
+        "before": {
+          "count": 60.0,
+          "mean_ms": 23.005964992141042,
+          "median_ms": 22.727549978299066,
+          "p95_ms": 24.602500023320317,
+          "min_ms": 20.8062999881804,
+          "max_ms": 33.132099953945726
+        },
+        "after": {
+          "count": 60.0,
+          "mean_ms": 2.5019766617333516,
+          "median_ms": 2.2730999626219273,
+          "p95_ms": 3.60180001007393,
+          "min_ms": 2.0625999895855784,
+          "max_ms": 4.193599976133555
+        },
+        "speedup_mean": 9.195115743486861
+      }
+    }
+  ],
+  "parity": {
+    "all_same": true,
+    "max_score_diff": 3.3306690738754696e-16,
+    "lambdas": {
+      "0.0": {
+        "same_ids": true,
+        "max_score_diff": 1.1102230246251565e-16
+      },
+      "0.3": {
+        "same_ids": true,
+        "max_score_diff": 3.3306690738754696e-16
+      },
+      "0.7": {
+        "same_ids": true,
+        "max_score_diff": 1.1102230246251565e-16
+      },
+      "1.0": {
+        "same_ids": true,
+        "max_score_diff": 0.0
+      }
+    }
+  }
+}

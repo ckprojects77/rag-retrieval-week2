@@ -1,0 +1,5559 @@
+{
+  "generated_at": "2026-12-23T14:09:20+00:00",
+  "metrics_version": "1.0",
+  "dataset": {
+    "version": "1.0",
+    "question_count": 38,
+    "topic_count": 15,
+    "topics": [
+      "AWS",
+      "Azure",
+      "CI/CD",
+      "Cloud Computing",
+      "Docker",
+      "Git and GitHub",
+      "GitHub Actions",
+      "Google Cloud",
+      "Jenkins",
+      "Kubernetes",
+      "Linux",
+      "Monitoring",
+      "Networking",
+      "Security and DevSecOps",
+      "Terraform"
+    ],
+    "chunk_count": 95,
+    "source_count": 14,
+    "labelled_chunk_references": 60,
+    "distinct_labelled_chunks": 58
+  },
+  "settings": {
+    "top_k": 4,
+    "rerank": false,
+    "metadata_filter": "category from each question",
+    "shared_manager": true,
+    "rank_metric_convention": "mean over questions with a non-empty relevant set; P95 uses nearest-rank without interpolation"
+  },
+  "embeddings": "real: Gemini embedding service (models/gemini-embedding-001)",
+  "question_count": 38,
+  "strategies": [
+    {
+      "strategy": "bm25",
+      "top_k": 4,
+      "question_count": 38,
+      "evaluated_questions": 38,
+      "unjudged_questions": 0,
+      "precision_at_k": 0.342105,
+      "recall_at_k": 0.885965,
+      "hit_rate_at_k": 0.947368,
+      "mrr": 0.894737,
+      "latency_ms": {
+        "count": 38.0,
+        "mean_ms": 1.4878,
+        "median_ms": 0.966,
+        "p95_ms": 4.7068,
+        "min_ms": 0.7155,
+        "max_ms": 12.7738
+      }
+    },
+    {
+      "strategy": "semantic",
+      "top_k": 4,
+      "question_count": 38,
+      "evaluated_questions": 38,
+      "unjudged_questions": 0,
+      "precision_at_k": 0.381579,
+      "recall_at_k": 0.973684,
+      "hit_rate_at_k": 1.0,
+      "mrr": 0.960526,
+      "latency_ms": {
+        "count": 38.0,
+        "mean_ms": 1483.9246,
+        "median_ms": 1470.9584,
+        "p95_ms": 1593.9651,
+        "min_ms": 1415.337,
+        "max_ms": 1764.8154
+      }
+    },
+    {
+      "strategy": "topk",
+      "top_k": 4,
+      "question_count": 38,
+      "evaluated_questions": 38,
+      "unjudged_questions": 0,
+      "precision_at_k": 0.381579,
+      "recall_at_k": 0.973684,
+      "hit_rate_at_k": 1.0,
+      "mrr": 0.960526,
+      "latency_ms": {
+        "count": 38.0,
+        "mean_ms": 6.9257,
+        "median_ms": 6.9538,
+        "p95_ms": 9.2291,
+        "min_ms": 4.7998,
+        "max_ms": 9.9328
+      }
+    },
+    {
+      "strategy": "metadata",
+      "top_k": 4,
+      "question_count": 38,
+      "evaluated_questions": 38,
+      "unjudged_questions": 0,
+      "precision_at_k": 0.059211,
+      "recall_at_k": 0.131579,
+      "hit_rate_at_k": 0.131579,
+      "mrr": 0.08114,
+      "latency_ms": {
+        "count": 38.0,
+        "mean_ms": 6.1103,
+        "median_ms": 5.9505,
+        "p95_ms": 9.0886,
+        "min_ms": 3.7364,
+        "max_ms": 10.1481
+      }
+    },
+    {
+      "strategy": "mmr",
+      "top_k": 4,
+      "question_count": 38,
+      "evaluated_questions": 38,
+      "unjudged_questions": 0,
+      "precision_at_k": 0.368421,
+      "recall_at_k": 0.947368,
+      "hit_rate_at_k": 1.0,
+      "mrr": 0.960526,
+      "latency_ms": {
+        "count": 38.0,
+        "mean_ms": 20.5377,
+        "median_ms": 18.4978,
+        "p95_ms": 32.2518,
+        "min_ms": 11.4597,
+        "max_ms": 49.309
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "top_k": 4,
+      "question_count": 38,
+      "evaluated_questions": 38,
+      "unjudged_questions": 0,
+      "precision_at_k": 0.368421,
+      "recall_at_k": 0.951754,
+      "hit_rate_at_k": 1.0,
+      "mrr": 0.947368,
+      "latency_ms": {
+        "count": 38.0,
+        "mean_ms": 14.0962,
+        "median_ms": 13.815,
+        "p95_ms": 22.9987,
+        "min_ms": 9.8695,
+        "max_ms": 29.5694
+      }
+    }
+  ],
+  "details": [
+    {
+      "question_id": "Q01",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_devops_monitoring.md::recursive::0007::b4766b9a46"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.7738,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1764.8154,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 8.5042,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.5352,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 49.309,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q01",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 29.5694,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.8855,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1436.8212,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.6019,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.1786,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.3795,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q02",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 16.1427,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_devops_security.md::recursive::0002::e47e2699ba",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 0.9394,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1563.6612,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 6.9445,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.9971,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 25.0204,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q03",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd"
+      ],
+      "relevant_ids": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_cloud_basics.md::recursive::0004::a1c7010bd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 13.8575,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.1605,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1476.4267,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.9429,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.238,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 24.5514,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q04",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.2856,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_google_cloud.md::recursive::0003::8ce8fb5309",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.0816,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_google_cloud.md::recursive::0003::8ce8fb5309"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1484.0439,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_google_cloud.md::recursive::0003::8ce8fb5309"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.3138,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 4.0785,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+        "data_cloud_google_cloud.md::recursive::0003::8ce8fb5309"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 26.4195,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q05",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_google_cloud.md::recursive::0003::8ce8fb5309",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 15.6577,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_devops_monitoring.md::recursive::0007::b4766b9a46"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.948,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1479.394,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 6.2373,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.25,
+      "latency_ms": 5.3322,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.4348,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q06",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 13.2912,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_devops_networking.md::recursive::0008::fc656eca31",
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.2876,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_devops_networking.md::recursive::0001::acbbbda333",
+        "data_devops_networking.md::recursive::0000::08595722bc"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1440.2603,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_devops_networking.md::recursive::0001::acbbbda333",
+        "data_devops_networking.md::recursive::0000::08595722bc"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.9965,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 6.225,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0005::f09ef66f5e",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 23.5976,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q07",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719",
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_ids": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 13.8158,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_azure.md::recursive::0002::7cbd6f3e94",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0001::a74b99de54"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.8275,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0002::7cbd6f3e94"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0001::a74b99de54"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1542.3591,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0002::7cbd6f3e94"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0001::a74b99de54"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 6.1084,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0001::a74b99de54"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 3.8925,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0001::a74b99de54"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 21.8122,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q08",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0002::7cbd6f3e94",
+        "data_cloud_azure.md::recursive::0005::640f328155"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0001::a74b99de54"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.4397,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0",
+        "data_cloud_azure.md::recursive::0002::7cbd6f3e94",
+        "data_cloud_google_cloud.md::recursive::0004::88fd6fcf22"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 1.7126,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0004::b82cf23670",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1427.2918,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0004::b82cf23670",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.1789,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.4728,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0",
+        "data_cloud_cloud_basics.md::recursive::0000::e435082a39",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.9442,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q09",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0000::494f3a1e21",
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0",
+        "data_cloud_azure.md::recursive::0002::7cbd6f3e94",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0003::640f0a0cc0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 12.2116,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0004::b82cf23670",
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0005::640f328155"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 1.4697,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1559.8943,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 6.5105,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 3.8265,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_cloud_azure.md::recursive::0004::b82cf23670"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0005::640f328155"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 16.5205,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q10",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0001::a74b99de54",
+        "data_cloud_azure.md::recursive::0004::b82cf23670",
+        "data_cloud_azure.md::recursive::0000::494f3a1e21"
+      ],
+      "relevant_ids": [
+        "data_cloud_azure.md::recursive::0005::640f328155",
+        "data_cloud_azure.md::recursive::0006::799047224b"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_azure.md::recursive::0005::640f328155"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 15.0172,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6",
+        "data_cloud_google_cloud.md::recursive::0002::84ca5c62ef",
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.1037,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6",
+        "data_cloud_google_cloud.md::recursive::0002::84ca5c62ef",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1489.3484,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6",
+        "data_cloud_google_cloud.md::recursive::0002::84ca5c62ef",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.535,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 3.9089,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6",
+        "data_cloud_cloud_basics.md::recursive::0005::402f2ecb78",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 29.9599,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q11",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6",
+        "data_cloud_google_cloud.md::recursive::0002::84ca5c62ef",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0001::78e99244a6"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 22.9987,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0004::88fd6fcf22"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.6183,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_google_cloud.md::recursive::0004::88fd6fcf22"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1469.2751,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_google_cloud.md::recursive::0004::88fd6fcf22"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.2379,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 3.7364,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0004::88fd6fcf22"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 15.3965,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q12",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_google_cloud.md::recursive::0004::88fd6fcf22"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 15.0666,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9404,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1440.263,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 6.9631,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_cloud_aws_services.md::recursive::0002::7d927a72f4",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.0987,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 13.553,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q13",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d"
+      ],
+      "relevant_ids": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_in_top_k": [
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.0232,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_networking.md::recursive::0008::fc656eca31",
+        "data_cloud_google_cloud.md::recursive::0008::b9d1c30ed4",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.7078,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_linux_commands.md::recursive::0002::f52be5eea3",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1442.3144,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_linux_commands.md::recursive::0002::f52be5eea3",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 8.5185,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.3751,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_linux_commands.md::recursive::0002::f52be5eea3",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_networking.md::recursive::0002::3be877eef6"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.2518,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q14",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_networking.md::recursive::0008::fc656eca31",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_linux_commands.md::recursive::0002::f52be5eea3"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.6113,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_networking.md::recursive::0009::5d904a14fe",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9543,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_linux_commands.md::recursive::0002::f52be5eea3"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1462.8433,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_linux_commands.md::recursive::0002::f52be5eea3"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 9.2291,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.6522,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 24.4577,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q15",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0",
+        "data_devops_linux_commands.md::recursive::0000::5ab14cacf9",
+        "data_cloud_aws_services.md::recursive::0001::a27531b843",
+        "data_devops_linux_commands.md::recursive::0003::6f78181fd1"
+      ],
+      "relevant_ids": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_linux_commands.md::recursive::0001::5fad017fe0"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.6961,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_cloud_google_cloud.md::recursive::0007::953d32c94f",
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 4.7068,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0004::71fd27ec00"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1493.3005,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0004::71fd27ec00"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 9.9328,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.3892,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 26.9557,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q16",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.5525,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644",
+        "data_devops_networking.md::recursive::0006::e5cd577441"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9566,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1476.9662,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_devops_networking.md::recursive::0003::e73e24877b"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 8.9153,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.8077,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_devops_networking.md::recursive::0006::e5cd577441"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 19.4534,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q17",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_networking.md::recursive::0006::e5cd577441",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0005::f09ef66f5e"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.4236,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_monitoring.md::recursive::0007::b4766b9a46",
+        "data_devops_networking.md::recursive::0001::acbbbda333",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9001,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_devops_networking.md::recursive::0004::71fd27ec00"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1496.603,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_devops_networking.md::recursive::0004::71fd27ec00"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.7949,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.206,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333",
+        "data_devops_networking.md::recursive::0002::3be877eef6",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 18.949,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q18",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333",
+        "data_cloud_aws_services.md::recursive::0004::64970bb143",
+        "data_cloud_google_cloud.md::recursive::0006::e27493d644"
+      ],
+      "relevant_ids": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_networking.md::recursive::0000::08595722bc",
+        "data_devops_networking.md::recursive::0001::acbbbda333"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.928,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_cicd.md::recursive::0004::ca5f844682",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.0731,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1583.3972,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.8384,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 10.1481,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 25.8915,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q19",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0004::5614178a6a"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5",
+        "data_devops_git_github.md::recursive::0000::a600ea7768"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.9201,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.8239,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1426.2046,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 6.4642,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 6.0934,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.8548,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q20",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_git_github.md::recursive::0001::bc2bc23bc5"
+      ],
+      "relevant_ids": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e",
+        "data_devops_git_github.md::recursive::0003::1c3f6ea68b"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.4941,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0004::603fbec3cf",
+        "data_devops_docker.md::recursive::0003::1e6f80255e"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9255,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1551.5348,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.9439,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 6.604,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 18.1033,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q21",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0004::603fbec3cf"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.7734,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.3296,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1461.9627,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.8996,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.4266,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0001::8e2fbdf6b5"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.9556,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q22",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c",
+        "data_devops_docker.md::recursive::0003::1e6f80255e",
+        "data_devops_docker.md::recursive::0000::10ad0dd55d",
+        "data_devops_security.md::recursive::0003::15b53fab74"
+      ],
+      "relevant_ids": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_docker.md::recursive::0002::1d583f839c"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 13.6456,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.8351,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1434.7618,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.0344,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 6.1464,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 13.4021,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q23",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 13.9973,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0006::ee015e5f23",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 0.9022,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1448.6131,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.8147,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 6.1241,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 17.711,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q24",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_monitoring.md::recursive::0006::ee015e5f23",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_kubernetes.md::recursive::0002::ac84dfee19"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 12.3008,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_aws_services.md::recursive::0006::fafe299c21",
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+        "data_cloud_google_cloud.md::recursive::0005::c42b76af9d",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 0.8893,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e",
+        "data_devops_networking.md::recursive::0006::e5cd577441"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1436.184,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e",
+        "data_devops_networking.md::recursive::0006::e5cd577441"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.218,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 6.7273,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042",
+        "data_devops_networking.md::recursive::0006::e5cd577441",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 28.2411,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q25",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1",
+        "data_devops_kubernetes.md::recursive::0003::400d47f47e",
+        "data_cloud_aws_services.md::recursive::0006::fafe299c21",
+        "data_devops_monitoring.md::recursive::0006::ee015e5f23"
+      ],
+      "relevant_ids": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.9103,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0004::ca5f844682"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9645,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1458.4627,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 8.1313,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 9.0886,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0006::b7f979b119",
+        "data_devops_cicd.md::recursive::0004::ca5f844682"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 28.3497,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q26",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_cicd.md::recursive::0004::ca5f844682"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.4433,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119",
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_cicd.md::recursive::0007::0d69de037b",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 2.2458,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119",
+        "data_devops_cicd.md::recursive::0007::0d69de037b",
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1481.0246,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119",
+        "data_devops_cicd.md::recursive::0007::0d69de037b",
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.7874,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.5776,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 17.5968,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q27",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119",
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_cicd.md::recursive::0007::0d69de037b",
+        "data_devops_kubernetes.md::recursive::0001::0109eaa1cc"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0006::b7f979b119"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 17.5895,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_cloud_azure.md::recursive::0004::b82cf23670"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.2579,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 1439.469,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 5.0047,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.333333,
+      "latency_ms": 7.1464,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_git_github.md::recursive::0000::a600ea7768",
+        "data_devops_cicd.md::recursive::0001::54127b333d"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 15.3486,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q28",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 10.6008,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce",
+        "data_devops_cicd.md::recursive::0004::ca5f844682",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf"
+      ],
+      "relevant_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.82,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_cicd.md::recursive::0004::ca5f844682",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b"
+      ],
+      "relevant_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1438.4287,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_cicd.md::recursive::0004::ca5f844682",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b"
+      ],
+      "relevant_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.6461,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 4.8188,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_cicd.md::recursive::0004::ca5f844682",
+        "data_devops_kubernetes.md::recursive::0000::94a3afb042"
+      ],
+      "relevant_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.5873,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q29",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce",
+        "data_devops_cicd.md::recursive::0004::ca5f844682",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_jenkins.md::recursive::0003::8a1514d2f9"
+      ],
+      "relevant_ids": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0001::28be5b88ce"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.1428,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.666667,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.7155,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_cicd.md::recursive::0005::71d6734a51"
+      ],
+      "precision_at_k": 0.75,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1415.337,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_cicd.md::recursive::0005::71d6734a51"
+      ],
+      "precision_at_k": 0.75,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.6216,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.3107,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0005::71d6734a51"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_cicd.md::recursive::0005::71d6734a51"
+      ],
+      "precision_at_k": 0.75,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.4814,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q30",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_jenkins.md::recursive::0000::bc1835b4cf"
+      ],
+      "relevant_ids": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e",
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_cicd.md::recursive::0005::71d6734a51",
+        "data_devops_jenkins.md::recursive::0004::b95249002e"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.666667,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 9.8695,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688",
+        "data_cloud_aws_services.md::recursive::0000::13fa1c5a98",
+        "data_devops_terraform.md::recursive::0004::c8facd6aeb"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.8462,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688",
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0004::c8facd6aeb"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1488.7526,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688",
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0004::c8facd6aeb"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.6064,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.2525,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688",
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 15.0573,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q31",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688",
+        "data_devops_terraform.md::recursive::0004::c8facd6aeb",
+        "data_devops_terraform.md::recursive::0002::b3490debec"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.3991,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d",
+        "data_devops_terraform.md::recursive::0004::c8facd6aeb",
+        "data_devops_terraform.md::recursive::0000::57668cd6cd"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.081,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 1593.9651,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 5.9655,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.6159,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d",
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0001::984f002688"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0003::b22594fc3d",
+        "data_devops_terraform.md::recursive::0002::b3490debec"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 11.4597,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q32",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0000::57668cd6cd",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d",
+        "data_devops_terraform.md::recursive::0004::c8facd6aeb"
+      ],
+      "relevant_ids": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_terraform.md::recursive::0002::b3490debec",
+        "data_devops_terraform.md::recursive::0003::b22594fc3d"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.8396,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_git_github.md::recursive::0002::9db2a32d0e"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9675,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1505.2799,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 5.9287,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.0919,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_cloud_aws_services.md::recursive::0006::fafe299c21",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 21.0643,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q33",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0006::ee015e5f23"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 16.4848,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0007::b4766b9a46",
+        "data_cloud_google_cloud.md::recursive::0000::333ccfaccd"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.0736,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0006::ee015e5f23"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1472.6418,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_devops_monitoring.md::recursive::0006::ee015e5f23"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 6.6798,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.5847,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 14.9956,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q34",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b",
+        "data_devops_monitoring.md::recursive::0001::e00e6082af",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8",
+        "data_cloud_google_cloud.md::recursive::0008::b9d1c30ed4"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0002::b3894ed89b"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 13.8142,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0003::12a7d9750d",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719",
+        "data_cloud_azure.md::recursive::0007::404b455410"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.7837,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0003::12a7d9750d",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 1446.1297,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0003::12a7d9750d",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 4.7998,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.8441,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0003::12a7d9750d",
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_devops_monitoring.md::recursive::0000::5ff9325af8"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 14.3733,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q35",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_monitoring.md::recursive::0003::12a7d9750d",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64",
+        "data_cloud_aws_services.md::recursive::0005::386f00c719",
+        "data_cloud_google_cloud.md::recursive::0007::953d32c94f"
+      ],
+      "relevant_ids": [
+        "data_devops_monitoring.md::recursive::0004::8ab8d4c11b",
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_monitoring.md::recursive::0005::eae545cd64"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 15.4514,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_cloud_cloud_basics.md::recursive::0002::2156ea1096",
+        "data_devops_monitoring.md::recursive::0007::b4766b9a46"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 0.9863,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_security.md::recursive::0007::5ceb477cf1",
+        "data_devops_security.md::recursive::0002::e47e2699ba"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1432.9595,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_security.md::recursive::0007::5ceb477cf1",
+        "data_devops_security.md::recursive::0002::e47e2699ba"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.2067,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 7.1298,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+        "data_devops_security.md::recursive::0007::5ceb477cf1"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 18.8923,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q36",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_cloud_aws_services.md::recursive::0003::1607e7a6ca",
+        "data_devops_security.md::recursive::0002::e47e2699ba",
+        "data_cloud_cloud_basics.md::recursive::0003::c7ebf0e94c"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 10.5013,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0002::e47e2699ba",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1.1664,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0002::e47e2699ba",
+        "data_devops_security.md::recursive::0004::63a268a844",
+        "data_devops_networking.md::recursive::0004::71fd27ec00"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1485.123,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0002::e47e2699ba",
+        "data_devops_security.md::recursive::0004::63a268a844",
+        "data_devops_networking.md::recursive::0004::71fd27ec00"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 7.9729,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 6.1601,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_security.md::recursive::0002::e47e2699ba",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 15.7518,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q37",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0002::e47e2699ba",
+        "data_devops_networking.md::recursive::0004::71fd27ec00",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0003::15b53fab74",
+        "data_devops_security.md::recursive::0004::63a268a844"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.0022,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "bm25",
+      "retrieved_ids": [
+        "data_cloud_cloud_basics.md::recursive::0001::afed70d759",
+        "data_devops_security.md::recursive::0005::4a8b8b4706",
+        "data_devops_security.md::recursive::0007::5ceb477cf1",
+        "data_devops_kubernetes.md::recursive::0004::d2b33602a1"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 0.8743,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "semantic",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_devops_security.md::recursive::0007::5ceb477cf1",
+        "data_devops_security.md::recursive::0002::e47e2699ba"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 1443.0211,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "topk",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0000::c40ebbc618",
+        "data_devops_security.md::recursive::0007::5ceb477cf1",
+        "data_devops_security.md::recursive::0002::e47e2699ba"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0001::c5663dbe49"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 0.5,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 8.1485,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "metadata",
+      "retrieved_ids": [
+        "data_devops_cicd.md::recursive::0000::e1e3f4098b",
+        "data_devops_cicd.md::recursive::0001::54127b333d",
+        "data_devops_cicd.md::recursive::0002::c3cd4b6eda",
+        "data_devops_cicd.md::recursive::0003::48fe5b01a1"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "relevant_in_top_k": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "hit_at_k": 0.0,
+      "mrr": 0.0,
+      "latency_ms": 5.3501,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "mmr",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706",
+        "data_devops_security.md::recursive::0007::5ceb477cf1",
+        "data_devops_security.md::recursive::0000::c40ebbc618"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 21.3477,
+      "partial": false,
+      "reason": null
+    },
+    {
+      "question_id": "Q38",
+      "strategy": "hybrid",
+      "retrieved_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0007::5ceb477cf1",
+        "data_devops_security.md::recursive::0005::4a8b8b4706",
+        "data_devops_security.md::recursive::0002::e47e2699ba"
+      ],
+      "relevant_ids": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "relevant_in_top_k": [
+        "data_devops_security.md::recursive::0001::c5663dbe49",
+        "data_devops_security.md::recursive::0005::4a8b8b4706"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "hit_at_k": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 15.8882,
+      "partial": false,
+      "reason": null
+    }
+  ]
+}
